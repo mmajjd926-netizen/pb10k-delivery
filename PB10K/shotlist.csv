@@ -1,0 +1,5 @@
+﻿shot,start_frame,end_frame,frames,timecode_in,timecode_out,camera,lens_mm,content
+SH010_Hero,1,120,120,0.00,5.00,CAM_SH010_Hero,70,成品环绕，光线扫过外壳，电量灯亮起
+SH020_Explode,121,312,192,5.00,13.00,CAM_SH020_Explode,60,螺丝旋出，零件逐层散开
+SH030_Detail,313,432,120,13.00,18.00,CAM_SH030_Detail,85,沿散开零件的近景
+SH040_Reassemble,433,576,144,18.00,24.00,CAM_SH040_Reassemble,55,零件逐层合拢，回到成品

@@ -1,0 +1,3071 @@
+{
+ "project": "PB10K",
+ "duration_seconds": 24.0,
+ "blender": "4.5.18 LTS",
+ "fps": 24,
+ "unit": [
+  "METRIC",
+  1.0
+ ],
+ "res": [
+  1920,
+  1080,
+  100
+ ],
+ "samples": 24,
+ "view": [
+  "AgX",
+  "AgX - Medium High Contrast"
+ ],
+ "frames": [
+  1,
+  576
+ ],
+ "shots": [
+  {
+   "name": "SH010_Hero",
+   "start": 1,
+   "end": 120,
+   "camera": "CAM_SH010_Hero",
+   "lens": 70.0,
+   "camera_keys": 6
+  },
+  {
+   "name": "SH020_Explode",
+   "start": 121,
+   "end": 312,
+   "camera": "CAM_SH020_Explode",
+   "lens": 60.0,
+   "camera_keys": 6
+  },
+  {
+   "name": "SH030_Detail",
+   "start": 313,
+   "end": 432,
+   "camera": "CAM_SH030_Detail",
+   "lens": 85.0,
+   "camera_keys": 6
+  },
+  {
+   "name": "SH040_Reassemble",
+   "start": 433,
+   "end": 576,
+   "camera": "CAM_SH040_Reassemble",
+   "lens": 55.0,
+   "camera_keys": 9
+  }
+ ],
+ "bones": 15,
+ "objects": 32,
+ "tris": 73024,
+ "external_post": "none (ffmpeg only)",
+ "third_party_assets": [],
+ "rights": "RIGHTS_权利说明.md",
+ "files": [
+  {
+   "path": "01_project/PB10K.blend",
+   "bytes": 1048346,
+   "sha256": "f009ed4593ce1c3f183f8e6848ca4b7488d3178c4b6e70398fff0ad8ba012096"
+  },
+  {
+   "path": "01_project/build.py",
+   "bytes": 24512,
+   "sha256": "35810007efe77f8fa220691516e11267d56b5583ad453476b596ad8ef1b76cb0"
+  },
+  {
+   "path": "01_project/check_collisions.py",
+   "bytes": 734,
+   "sha256": "68267ea013576812e7b783c9746ce27e7b6b1f7dc805c22ec2d950fabfac5077"
+  },
+  {
+   "path": "01_project/inspect_blend.py",
+   "bytes": 1752,
+   "sha256": "860f7666d40e191410cf2ec06c52b6a4077fefa31f84e8958487586006d8b60d"
+  },
+  {
+   "path": "02_assets/README.txt",
+   "bytes": 109,
+   "sha256": "5bb346894323f91251b157c779fb860e46d484a4b3602cc3c20116edec65a7a3"
+  },
+  {
+   "path": "03_cache/README.txt",
+   "bytes": 118,
+   "sha256": "e1fddc2b2bf20081addf29575b1ef6d64e6b5046373d30247c22da0b35273cf8"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0001.exr",
+   "bytes": 428988,
+   "sha256": "dbf168c61aea1a7c3d82ddd9f79658b486dde5f34c3a830fc91b05ad8c0b0be8"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0002.exr",
+   "bytes": 429112,
+   "sha256": "98357f5ffa03961b30ca77b920332b96f009ac21a313bd481e28c99bc0617b02"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0003.exr",
+   "bytes": 429132,
+   "sha256": "2fd85d77517af032f40804165867b147b09c47fe6e68e502d99fbda550a8c12f"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0004.exr",
+   "bytes": 429069,
+   "sha256": "aa5866d303575fb1d655e8a4433a288ca0ff16fafdf24542226a3fa584facb7e"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0005.exr",
+   "bytes": 428650,
+   "sha256": "4e3654f0bfd8e670cdf20f67cb51a3cb6aa9d9878c944053290974e3d617fce6"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0006.exr",
+   "bytes": 428958,
+   "sha256": "8e23b26381d5da3d9384570d5625a9b4d5000856d0e3fa312a872cf80d51a1f9"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0007.exr",
+   "bytes": 428900,
+   "sha256": "4bcc4d1de0f9ecc80436b9fe9d6cdb6d619786efb21ed96b11197cc67b94f45c"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0008.exr",
+   "bytes": 429669,
+   "sha256": "99b5f26eec69a0a56d18902228befd99c15f582eb3b59de407fcd76ee062c010"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0009.exr",
+   "bytes": 429267,
+   "sha256": "3b7c449581c02c6fdd07a5d37d2b1256f0acfefae24a74f19aeca5adf91e8119"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0010.exr",
+   "bytes": 428936,
+   "sha256": "6dd5fe502f2a256895f7f7aaf09b667ec03de8667e02a739d2956174fdf3d4f9"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0011.exr",
+   "bytes": 428961,
+   "sha256": "f402c5378187a8d048fcb277c61ef7d6f04d0a046bbe2ab86350f763f7e9477f"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0012.exr",
+   "bytes": 428539,
+   "sha256": "1969e5fb5c046ecae19e6e1729fdfbd060908057959daa75467a212c8a763805"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0013.exr",
+   "bytes": 428939,
+   "sha256": "894b6d245ce254474aab1e72205fcf34c947dc2ae5270431096a8c09a6df2827"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0014.exr",
+   "bytes": 428601,
+   "sha256": "e99149ae9c2d78a1bb91aad37156ddef074c570f3a6a036d39d676dc3028492a"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0015.exr",
+   "bytes": 429018,
+   "sha256": "dfbb40e1bf68e3c7f07b092a2063696de92c50ec68efbf3f155519fd35e376c6"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0016.exr",
+   "bytes": 429786,
+   "sha256": "1c0a3cd1bc9f78d5f52538c2e964f92014352b390c77b8c7c66c01fb5a46db7e"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0017.exr",
+   "bytes": 430144,
+   "sha256": "13089ef56e57e5091df27646fe6aafcf7c142ea041dde0fb50ed21fab9629463"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0018.exr",
+   "bytes": 431293,
+   "sha256": "39e51de4168a0d381454d31ce2c7511d5b06e8346c6e7805d52c175b59633173"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0019.exr",
+   "bytes": 430878,
+   "sha256": "a49c496e782a8d11a3abb6ac278380d236c50265c5a21cef68b87b8fca47fd38"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0020.exr",
+   "bytes": 431377,
+   "sha256": "ddbfc38f9e131b0ee68fcfadde1ffc3561129d0a7e6aed357063189e01d9af6a"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0021.exr",
+   "bytes": 431780,
+   "sha256": "0e9ca84aaa07fb2d7f4b4f6ce050b4e8ea35c0041f462be226056251255e3d71"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0022.exr",
+   "bytes": 432488,
+   "sha256": "97581ed628b9d6642d4f3e5d00c5924a884c271f66487480a6510d6fd156835f"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0023.exr",
+   "bytes": 432819,
+   "sha256": "2f2b109fb6486d16d4bedd130dc9f6019e13a1ab32ea5142e604ea14b9511348"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0024.exr",
+   "bytes": 432177,
+   "sha256": "daa57d857071f39d2e30c80a7cbe4727a6034ff4a4e35232054a832e19012f0c"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0025.exr",
+   "bytes": 431675,
+   "sha256": "22aa1cb75e1d0b1c0209e29d917b4ff88b7a905f6970a0fcaeac8adc47c04d95"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0026.exr",
+   "bytes": 433046,
+   "sha256": "0bb556f11ccbf18e8e1cefef88106b101ecac515b881538eca52fd9bb4edc899"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0027.exr",
+   "bytes": 432894,
+   "sha256": "98af201006d8803ad13206861675e872a058bf1314fc37d84c21da81b8d64da1"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0028.exr",
+   "bytes": 433176,
+   "sha256": "553147bdccc8dc992fe8c99b8a3fb1d1a0cf7b50f862745f5760b7a9f716c024"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0029.exr",
+   "bytes": 433025,
+   "sha256": "7b87aa1256e5408423f74f1c0731c2096955376edc24f02e3e271460e4907b51"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0030.exr",
+   "bytes": 433307,
+   "sha256": "6d2b0dce52bc3bc1237ad9ba82496e6b17801fc0c8da3f5b4078963a285ba549"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0031.exr",
+   "bytes": 434235,
+   "sha256": "3e80442aa41174711685834087b0d61ad0f27bc04a52b806730041889c8a2dd1"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0032.exr",
+   "bytes": 434430,
+   "sha256": "58bd729b51012e92794c2031ae0c7fe36f1cd47d6a1aeda2dbdbf427313b0a2f"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0033.exr",
+   "bytes": 435339,
+   "sha256": "6418cf87cf5dc006fb246f4f7c5a495069621689256e27d1fe23b3109a6fdb9c"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0034.exr",
+   "bytes": 434631,
+   "sha256": "2bcfa9b47ff117da128ed303adae0fa5f272bdcb59455b17c1de874c7bbae4ab"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0035.exr",
+   "bytes": 434649,
+   "sha256": "c5a62c935a4f0ab984bf2a92adfdead0b6669f5870cf91088dcf7d3a611deff5"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0036.exr",
+   "bytes": 433884,
+   "sha256": "f95520f6cb6ee0219e57c2ee4edb2c83f2b9fb6378f614b63f0e3ff2572d154f"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0037.exr",
+   "bytes": 433564,
+   "sha256": "9bde08e865650f582533dcf66f7d6260bbcff7a511a3e0b268ce82b336936e39"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0038.exr",
+   "bytes": 432485,
+   "sha256": "1f2d950e2aff4e9e899af444d0418ca464e6d361ef56557f88bce8eb680220fa"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0039.exr",
+   "bytes": 432535,
+   "sha256": "67dfa81a3a4faebe66743a97d6674210fc6daf9a2c09e5976f9cfb2963e2b358"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0040.exr",
+   "bytes": 432445,
+   "sha256": "ceb6e8886023aaf6fdf388681b3ed4bfeb3e172d7984abfa1cb9888dcf6d66e9"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0041.exr",
+   "bytes": 432544,
+   "sha256": "ceb534377b87db59b10026645167162517d98e94ede8e555567b8f503b28e5fb"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0042.exr",
+   "bytes": 431436,
+   "sha256": "96c46cb55b2ea73a8818a1c6c79ce0e2073d3b59344bf4c17244731846c19acc"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0043.exr",
+   "bytes": 431180,
+   "sha256": "bd644b960f4581697380a1beb6b3622e25d1912088174fffec3654cc0f9bae27"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0044.exr",
+   "bytes": 429659,
+   "sha256": "a78842de1ec76bae342006e9a9b5e5fe2cbe8eca70aff6035b671a1ce5ef71ea"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0045.exr",
+   "bytes": 429288,
+   "sha256": "64a27588a79f80ce5373d58cbb6933cb2112a933e2f1b9f5cd0ac7927d3eba98"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0046.exr",
+   "bytes": 429383,
+   "sha256": "d638b17276e6ef6da6a8573ae6fa36e1b2d6efcef0311cbde104c513014efd39"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0047.exr",
+   "bytes": 428521,
+   "sha256": "930a0e49d98ebd56e78ff3182dd570ccd1a514b82250ddc2ccefc5bfbc6eae1d"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0048.exr",
+   "bytes": 427852,
+   "sha256": "aca584f7918657be7b5f7c9dc4977ffb9fa50de3ee7ab36f8a6f04b9dfaf418a"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0049.exr",
+   "bytes": 427552,
+   "sha256": "9082e5cc6045d26e73bf22e60da6713a09a387cc5bba3998f697e42c7a35f079"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0050.exr",
+   "bytes": 426236,
+   "sha256": "acbac025bdbcf56206ca8269f96fc82847d0160bc0a2247b42c85ea42b2a75bb"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0051.exr",
+   "bytes": 425781,
+   "sha256": "c3d270623e2ea948bafc7adea6b859cb9d39a4d192cc3e4a5b84386acc8dfa3e"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0052.exr",
+   "bytes": 424889,
+   "sha256": "48ba4380a5fc40f19d331b3cc66153c9cae58ee1c9f58e3e6cda4c4376792878"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0053.exr",
+   "bytes": 423907,
+   "sha256": "574e69056e74266c29db5004bf59c0735b50b0105ca99911da0141156ca950c4"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0054.exr",
+   "bytes": 422703,
+   "sha256": "4240070bf11383079a1b76c7c1815c09f9df9fc9c5db99333f3e65041a8cdaa7"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0055.exr",
+   "bytes": 422830,
+   "sha256": "3d06161fd701a3feddb045a82803757471603b49c04a4f6f6ddcf6944736af93"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0056.exr",
+   "bytes": 421519,
+   "sha256": "d056cd690f22a05d20afc27f1eac02f756c17372507359905d592625c340d70e"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0057.exr",
+   "bytes": 421059,
+   "sha256": "5571210a31c0ef438a1e2cbcefbd189d15fdaaf0ab7c880c552f14b1cd939a6e"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0058.exr",
+   "bytes": 419450,
+   "sha256": "3c9b0783332d933dc4f6ad405a063eed7875cfc790c77d80cba092c5ddf09d4d"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0059.exr",
+   "bytes": 418076,
+   "sha256": "bb76c143c70b073fe72b59ee1c25b43c967c5198ff4e84b85c7caee91e23a44a"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0060.exr",
+   "bytes": 416680,
+   "sha256": "6782ac618b716df7f70d56dfb659be1464a3a410e0fe18d18d454b16df02d08c"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0061.exr",
+   "bytes": 415485,
+   "sha256": "9f2054700d5af4a82744d41e178f7993390b857d26a379c36f6260caa25b874e"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0062.exr",
+   "bytes": 414454,
+   "sha256": "badba1cc04d366d507fd577af34b81de7271b7574c0f254562c3e3b018c918d2"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0063.exr",
+   "bytes": 413254,
+   "sha256": "1f4565a9dbc0466bc552549503357b2d7a01ba445f7d88d29e622f0d69c52a04"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0064.exr",
+   "bytes": 412229,
+   "sha256": "3dd325d5620db4c43d3429c186a9497e6e659070cc26bb30e08292858a1f4b4e"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0065.exr",
+   "bytes": 410956,
+   "sha256": "9aad12674fd57b818f435fcba40eaeb6c012ec8888c795232559aaa503955468"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0066.exr",
+   "bytes": 410632,
+   "sha256": "6d99f561132902abf2cc38105af6a7d1c61c075030e55f18b4698ebadfed391e"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0067.exr",
+   "bytes": 408454,
+   "sha256": "778f49e00339f94cca1d9a6e3aef10e7bd9830052f9934d281645356bbdf42fa"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0068.exr",
+   "bytes": 407525,
+   "sha256": "fdbd547f769e5f4b08467bd15184f56342b0ba22690b55fda9a482a19ce04f19"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0069.exr",
+   "bytes": 406181,
+   "sha256": "5b4cf5275e1c95620869e4e3fde0f865f115f79bd8e6d94c549df6300dc3e05c"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0070.exr",
+   "bytes": 405251,
+   "sha256": "4b58eb220d5f6830293e88f0fee56bba08a246cb94769339c940621c982e89ea"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0071.exr",
+   "bytes": 404653,
+   "sha256": "15294ede6af0613ad48cd5cbd74475e99dc4c34f3f95bf09cfc2c08c65eb6510"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0072.exr",
+   "bytes": 403205,
+   "sha256": "1505f37e31765ffcdb8b6efe2825b058fe4f3e7be2d54b0a877246e5561b74a6"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0073.exr",
+   "bytes": 402528,
+   "sha256": "192a353c6549ab02f6bd30f63f60873dc32166d13754aad6f4c327a6ed35fc3a"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0074.exr",
+   "bytes": 402048,
+   "sha256": "37449ffb3c77bed407c057a78d80ad6d57f152b51849e33f7138800aafb25390"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0075.exr",
+   "bytes": 400897,
+   "sha256": "10e47fe6201c39744234eb8d89f6bcc382446f7e1d36fb25965b94078134cb11"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0076.exr",
+   "bytes": 399579,
+   "sha256": "215ce35355a1b288341a78e2b0bb1fd73b7880588ee6058498887ea82772a5a8"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0077.exr",
+   "bytes": 398477,
+   "sha256": "3d0d493f8abe5143f5e319b91ed56ec440ed8a3bc6d521c99ad8284623cb0f33"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0078.exr",
+   "bytes": 397243,
+   "sha256": "12d8e03a6fbd38894bd948401d9f999ce3c41b53fc03e345c1c46ff1f13e0d6a"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0079.exr",
+   "bytes": 395707,
+   "sha256": "512f16908ac8bd118cb6ccf26ed23be29eb4b1e4391fdf2f18227a9ad8ff05ae"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0080.exr",
+   "bytes": 395082,
+   "sha256": "904d156b3e64bb84eca83fb4caeae28801b5d4ce96f0d4e4dbee32e6527daed9"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0081.exr",
+   "bytes": 393818,
+   "sha256": "8077b575f3fedb419f0156f1843e50c0b1136259f45896776c73bd1bf81d7226"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0082.exr",
+   "bytes": 392530,
+   "sha256": "276cfd82b76f7511eab9b93c1960e7cec834d84104747f5ddab1ec915f744963"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0083.exr",
+   "bytes": 391904,
+   "sha256": "b14c40e034a791499560bac821cd74993a43a0d3abb6cab8e654679e132e5f96"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0084.exr",
+   "bytes": 391047,
+   "sha256": "83a71f3233c26e841e56673889952c4d7ced2557022b461130841a5401939653"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0085.exr",
+   "bytes": 389884,
+   "sha256": "a0b8fa328b47f297eeab94812104654ed48f872655211444cbb692457c3a6939"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0086.exr",
+   "bytes": 389262,
+   "sha256": "5e8c416063c0285a1c4bca348afafc0850a843b95f3c92835f99857ef9483b99"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0087.exr",
+   "bytes": 387472,
+   "sha256": "c1eba27a52921b1dc05c0d4681b2fca4193dfb06f35e8bd2267cd9d7b5959c98"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0088.exr",
+   "bytes": 387176,
+   "sha256": "f4e39471a2aa58e6af6e3912bf1f0a3462f0a8b7329fd0835cf70cbf47d8ccf5"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0089.exr",
+   "bytes": 385710,
+   "sha256": "1b4ae795a2e16f76cf3600a86a75d7cd4e819724f8b802a0fc68a73bf30e905e"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0090.exr",
+   "bytes": 384940,
+   "sha256": "bb41aa3e1840c87091079728fa772654434665014f669a7e09f0a951bd2e9188"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0091.exr",
+   "bytes": 384201,
+   "sha256": "931eb6ccb183415c38b41a20d5c8689c792dabba1a0ff231afe4d0c1e100fdf6"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0092.exr",
+   "bytes": 383739,
+   "sha256": "e02123f9c275ea7d92f138b63130f6707c3a285943fe293e33fdb57bfa2ea01c"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0093.exr",
+   "bytes": 382645,
+   "sha256": "1019b8953ebc0ce5c596d8387eba998342dcf093ebf0c5553072bf8304e54764"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0094.exr",
+   "bytes": 382215,
+   "sha256": "bf92f0e2f42a88234b44e0b38b837a3e0dbb3f87a90580f9fcdbe03a71e61426"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0095.exr",
+   "bytes": 380762,
+   "sha256": "1e7df944b61626b514d3e716edbe07b784d989c528d1074e33fa97299f40aba9"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0096.exr",
+   "bytes": 380731,
+   "sha256": "c21f81ebf53c275d3c516005025b72ae23494a57fa1826271b0c4b6f5e07c83c"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0097.exr",
+   "bytes": 380501,
+   "sha256": "c8fe7af086084ad374b6f88556dd92292b5ad4f249f8a8d06f5b36754a1c890e"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0098.exr",
+   "bytes": 380392,
+   "sha256": "b23453ffed51f9e2e5287115226a22180208505844cbb1b4ad583ea95313748e"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0099.exr",
+   "bytes": 379071,
+   "sha256": "b56c712263521a7a40b8e7341f041b929f893473b9a9e92634b9510e0f0cf4e8"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0100.exr",
+   "bytes": 378821,
+   "sha256": "0a71289eb08ed7d764e9f8a577849867ca3af66291c05728f939d4e5138ce1b6"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0101.exr",
+   "bytes": 377910,
+   "sha256": "7d93f21ba2fc76582b035292905eb8dd7ba0d1fa6bf121e9c4e2b32f2a60c4a7"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0102.exr",
+   "bytes": 376870,
+   "sha256": "8b196c1efeaa2bd77a6c5186fdbfcbd8fd54738e40140a9f08fee8f9a3a156fa"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0103.exr",
+   "bytes": 376533,
+   "sha256": "8304f160a742e5c8f8dd31ffce952d2c0393e1cf225d502ad7c8a3464b1cab1a"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0104.exr",
+   "bytes": 376196,
+   "sha256": "9a53aee98c61d3faebd06748a171a4cd8e50248d83495755fe96aebc2154b1e4"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0105.exr",
+   "bytes": 375801,
+   "sha256": "dea008844dcfa3bf5d7327256f6299d65cdb7e4c065938d1ebb47d1636bce5cb"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0106.exr",
+   "bytes": 375263,
+   "sha256": "11a89418fff0b28b6abcdc87b321e90b64edda7c48c5858cc7a64cbeb9add145"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0107.exr",
+   "bytes": 375455,
+   "sha256": "2668606cc45fe99f66b6d977ed0cf1f3435e4873d868183a2622bfb345908075"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0108.exr",
+   "bytes": 375601,
+   "sha256": "de86a47cb7bd428c960aaf65261892733454ad94a21a6dd430e50eb323495afc"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0109.exr",
+   "bytes": 375328,
+   "sha256": "ee8dbf065ef890443f29b4f203948a90f039d2f3b473a612bd9601170503fa35"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0110.exr",
+   "bytes": 374735,
+   "sha256": "bc0884053f5243a8e2b798cafe68d228cdb1c592a53f14486b69d75bd855de60"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0111.exr",
+   "bytes": 373798,
+   "sha256": "15b229d80a999408ad73ccaaaa868cad87b60405c7f69e53fe4444f5fd81952e"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0112.exr",
+   "bytes": 373491,
+   "sha256": "eea4bc900e8a311948cd4dec2bb608c7076c55cb960baae5b8f5cb366a79ca3c"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0113.exr",
+   "bytes": 373495,
+   "sha256": "633c3bdc301a9b43cd5ecbd43b10fdc797f991f65441a239e6981efb5e19d94d"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0114.exr",
+   "bytes": 373121,
+   "sha256": "9e52f3645afa7718be48918a52ce304bcdabb70fd16c43a1af2a5fbd8677b872"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0115.exr",
+   "bytes": 373118,
+   "sha256": "d84ea808938720f2d473c1f9d00e5a6efb8649deb6eca4a029843c9005cee3ae"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0116.exr",
+   "bytes": 372816,
+   "sha256": "6e792aa43734c4b5d9d01f42003a2e3c814dbd018370af73b69500edb221eecd"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0117.exr",
+   "bytes": 372759,
+   "sha256": "342e9933d3c8f86297004a57bc65d1d37153fa6f9e067759c8e17ecf1e8f1e9f"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0118.exr",
+   "bytes": 372714,
+   "sha256": "5b2831fb86fb38d75c39c811fcf2ee30a8187c99b3f50bc927fd3aa0f07c1d05"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0119.exr",
+   "bytes": 372590,
+   "sha256": "a3a75c428328ae28cbf8b31a4d64aaddfdf1ca07852a5b9d45aa5bd8e4793087"
+  },
+  {
+   "path": "04_render/SH010_Hero/frame_0120.exr",
+   "bytes": 372729,
+   "sha256": "1882a34e1607bb92d9c76fe3d83a392c45522615f6e6afb134ecd30c78826086"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0121.exr",
+   "bytes": 308228,
+   "sha256": "a383fa17478759a1ffc4a08460708cc337eecca50ddb5f15298a01cf23837f1a"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0122.exr",
+   "bytes": 307987,
+   "sha256": "ecec30d852f037746ca81a1fc66f6b3c335c42c3417d994d90d6502d4f72b267"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0123.exr",
+   "bytes": 307783,
+   "sha256": "8a07012ec1d47c7a913f4cc04e2df4b8f95cbccfc252c9559bcef972beefeede"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0124.exr",
+   "bytes": 307933,
+   "sha256": "e329b49e4bd97b4101b1a195c15477a6aa7776aed7d98407f815a405f777e342"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0125.exr",
+   "bytes": 307802,
+   "sha256": "eafa28dfd0975a80077ae304759dde41643ded6512a20188b4d8da5349aac123"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0126.exr",
+   "bytes": 307123,
+   "sha256": "95075dc20abd1775c6d210b7253c23b83a8b741c4de41ccd0d65ce1600aec778"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0127.exr",
+   "bytes": 307219,
+   "sha256": "4813a5a48bae2715bcafd6c0e4d7664a97c9930c9664e802ded972040f6babde"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0128.exr",
+   "bytes": 306906,
+   "sha256": "d67c101d991880cbd517a85a167975c6c014da496953892290dcd2fcbad84cb6"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0129.exr",
+   "bytes": 306610,
+   "sha256": "a000a8c0c800e7717c809b93b49151fe91af2cc82e5d403fa85529274ae1c678"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0130.exr",
+   "bytes": 306994,
+   "sha256": "40b9c6c447138c151b78422febc54b2fd1b06c30d128810e9e48245f8069fe29"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0131.exr",
+   "bytes": 307813,
+   "sha256": "785bcdc19dc056327f651ac055b0baac5338251bcbcd00be59a37bbd0d659846"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0132.exr",
+   "bytes": 307261,
+   "sha256": "bd6bd24d727c13920023a2cf3fa956c9ac8de75b961caaedf2d990733800e1fc"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0133.exr",
+   "bytes": 306719,
+   "sha256": "c355282e883fc86d18704c577b7e9e4b23f6859c950427df366c797abc8174bf"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0134.exr",
+   "bytes": 306663,
+   "sha256": "10abb47fd765a72d0e87d5c27d95f014976b5397c68cf30c6e2e01a890e892b7"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0135.exr",
+   "bytes": 306700,
+   "sha256": "4ab4413febcd3220129b03e14f7d9917294eca8fa120deeecb61bc96ee77c982"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0136.exr",
+   "bytes": 305734,
+   "sha256": "2c4efd8cf67f6004ff56eeb8885b62dfbfc337c2ffe6664355afa0042d1604de"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0137.exr",
+   "bytes": 305309,
+   "sha256": "cf049f5c087fff0f2567df5e26741073551bd5d511716ac1aea5e87656099736"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0138.exr",
+   "bytes": 305401,
+   "sha256": "ba94313d59786a936a00f6da3660df78022f2ab876054d96c28bdf2dae992e3e"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0139.exr",
+   "bytes": 305226,
+   "sha256": "454b635f2f45bf67b5ec640bbd8ddcc22ec76765a96bd777917601655eaf5bd3"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0140.exr",
+   "bytes": 304640,
+   "sha256": "f3dd2582f91add404bd5242839f1ec632cc1917857e54ee8d79bc2059dc60bb7"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0141.exr",
+   "bytes": 305853,
+   "sha256": "44425223a30f41d93c939bc0d1db3bf8c369d4b2e70b9040f03b1a7b43c038e9"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0142.exr",
+   "bytes": 305125,
+   "sha256": "c31a5fbb8315c3bb648561b5263b1411267b7f9c2dd8d72f65e560eeb4fb45c7"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0143.exr",
+   "bytes": 304810,
+   "sha256": "ba9532449df9bfda2f858edcfef754817412ecc7fe8e69a21c6d38da7f0a85ef"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0144.exr",
+   "bytes": 303863,
+   "sha256": "ccaca2960d1c137b3051445323ad5fea562165d53dc04d7bdb22f8b954cd370f"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0145.exr",
+   "bytes": 303636,
+   "sha256": "79c91af807cb28ccfebd2e6f158bbab9f0919b4937386d317c43ae8a94064bc8"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0146.exr",
+   "bytes": 304791,
+   "sha256": "02d8df2e61889914e11b53d6df6bcfae68d246df784086d9d565c9299e05bb0a"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0147.exr",
+   "bytes": 304990,
+   "sha256": "117562205d7259b5af8adbc98b240edd5fd867ad61f2e74753a06bccd626e08c"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0148.exr",
+   "bytes": 306544,
+   "sha256": "42d8e2a7fd27a243d33887fe4e6c9c44077b5fbc895b71e03ff9e9ae561db4e5"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0149.exr",
+   "bytes": 308018,
+   "sha256": "6672a11b0688d9fc8a636eb5a249a16b582ed7b84146e4aef64b63a52269eb51"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0150.exr",
+   "bytes": 312599,
+   "sha256": "f64a91049e9058274d56c55371f92cb0eecfe9500f32360b6c1ea63d1daf5249"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0151.exr",
+   "bytes": 318302,
+   "sha256": "bae9c49563e55bada73a13369f7323f66b4ca673311d078a00efb35ca8eb4984"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0152.exr",
+   "bytes": 323218,
+   "sha256": "013c616d2538f094ecfcdbe379a27922e43fb39fbc41136fb0e4a845ff4822ff"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0153.exr",
+   "bytes": 331875,
+   "sha256": "68de3f2aa5b0eb28e4e6f8319fd38e86286ebf035fc0f43871a05b837bcccc8e"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0154.exr",
+   "bytes": 340221,
+   "sha256": "e51af26dc5c0bedf0b9f5bd3dae94910b4c6208f7cfbc1d6a1f1f6161d182f32"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0155.exr",
+   "bytes": 348371,
+   "sha256": "142910f47d1dbaa73ad6908894a7f114a7a7a39ac4be64f3383abe42443ffe48"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0156.exr",
+   "bytes": 357328,
+   "sha256": "fabcfec0d6336d54eca409e517ea815b06e348123e16e0e4091e2be36e20245a"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0157.exr",
+   "bytes": 363343,
+   "sha256": "5e4113136107d48b4cb112c7c36372aa8751b16812555d0002cc02ceac8b2a9e"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0158.exr",
+   "bytes": 370467,
+   "sha256": "ba28708e272d44e03cc1aa13c0547f6db96d5b3495bd36e704d0ef0a47229aff"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0159.exr",
+   "bytes": 378412,
+   "sha256": "53efb5cfdc026cdf4fce644d4e46b25b3e98915c77192026e8339f5183ed229a"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0160.exr",
+   "bytes": 387723,
+   "sha256": "63fbf4fab1ac8c2c302165ce70dcd44b76f1cbd7c10273c1947ea1125b470667"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0161.exr",
+   "bytes": 398468,
+   "sha256": "d0abf17c18a20f4d97119a22055cab4a6307a288d49264f919256aaf9fc38e76"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0162.exr",
+   "bytes": 406291,
+   "sha256": "67d82c3cb75eca75fb4be7409c8c92331ca1122da498254bfacb3c6fe5d6335e"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0163.exr",
+   "bytes": 418961,
+   "sha256": "d1e18da6be22e10c63b4879064dceddeb66b1cc9ec7cbe92b1d9d63269d160fa"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0164.exr",
+   "bytes": 433449,
+   "sha256": "96d37bfd83b42f324a73b2f257c3e52ed77ede32089102f27905b44ca550dd49"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0165.exr",
+   "bytes": 445450,
+   "sha256": "874f0cb1414869f755199d30b1e7d62d11f686843f2943396734c17b95d260a6"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0166.exr",
+   "bytes": 454448,
+   "sha256": "099ba36ce00eea6b06ce67aff7578a6ca033c0a7b8e5775f63f96a84262c6e3e"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0167.exr",
+   "bytes": 468572,
+   "sha256": "be86d20fe096291522becfd88b06abe3cc45e536ad6037e35a52b143128b1457"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0168.exr",
+   "bytes": 474851,
+   "sha256": "154cdcf1281051e38a810544da36c96fc598188f5b7b18eb31bf60e6a6d101bb"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0169.exr",
+   "bytes": 476897,
+   "sha256": "c88f560b4651d53d88ae47082eaff9eadc7546795225f8321da0d1ef9c3817b0"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0170.exr",
+   "bytes": 479172,
+   "sha256": "688d151e3f024a4cab37a649380729a112be149fc65a5a528effbb9e96ba9c5b"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0171.exr",
+   "bytes": 480707,
+   "sha256": "0cfd6bf94baa28825e4ff128a7230715c664a68db8f667f0b94e8ac5ee862798"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0172.exr",
+   "bytes": 484053,
+   "sha256": "ed9c176fbbac59b2b46c8693700cd7377ee6700e43850a40d457180b14db9a67"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0173.exr",
+   "bytes": 485137,
+   "sha256": "99a83f92e46fe595bdc91c3c9ce8b4d059610eb126e8f522ea7c441ced3a872e"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0174.exr",
+   "bytes": 484156,
+   "sha256": "4ea1653b55ca70ecfaa358e7bd7bb8318301112b5f78e0a6971d3d2d6f0e7947"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0175.exr",
+   "bytes": 484240,
+   "sha256": "284f8482a548abaff9e662206f321cb795afd6ba13e86ce32ea938d8cd18914a"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0176.exr",
+   "bytes": 483970,
+   "sha256": "c9a8e86ad558deb7da082faf82ff7ca95db53d46b5227cb44fec677420dbedcf"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0177.exr",
+   "bytes": 481733,
+   "sha256": "61d390b8196cf2cc43addab220456018fde1c61ccfbfc41603cf6649b994a83c"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0178.exr",
+   "bytes": 481149,
+   "sha256": "8088adac4158deaf2f1f9a214e3ac9f9196930d49fd4abc20ae986a0917ba2d1"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0179.exr",
+   "bytes": 480618,
+   "sha256": "32a6ba095c41e176927e3ca619049494490fcfea00279647c257e07d8ad3759e"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0180.exr",
+   "bytes": 476968,
+   "sha256": "21c128e7a10981ec00219ca339db3b4b9fe13bb34ee2db27a6e6fd64d1f5c2cb"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0181.exr",
+   "bytes": 473006,
+   "sha256": "281409540cee5ebe1d113ed9db0d25d7a6858a3980f398a5733a52b2dba8f92b"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0182.exr",
+   "bytes": 473411,
+   "sha256": "60f2693bd9df22cd777b97edf9ea542992c58abe6e06f5a8141f3b209c177ec3"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0183.exr",
+   "bytes": 473178,
+   "sha256": "c7b15577a562a5f08625ee4dc8c770fdc0cfd67df83bbaf5d4762208fdcfd8d5"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0184.exr",
+   "bytes": 470179,
+   "sha256": "b102de9416e18348ea22568de1ccfa27b49cfd5aaea907f54eade371a8ceeeb5"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0185.exr",
+   "bytes": 468278,
+   "sha256": "be54928c821ae745e364def309fbc1359cd91f4073866ca1137a058e3c4e02b2"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0186.exr",
+   "bytes": 468110,
+   "sha256": "22674ec71c6edf3899968fa5ec0effcb6f4a85156e1c3ce4e2b3eeba5e40d7d9"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0187.exr",
+   "bytes": 468261,
+   "sha256": "1f2c874cdcb0f7c83297eff99def136fbe23a40a510ebd98c999668b80055c82"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0188.exr",
+   "bytes": 471168,
+   "sha256": "cd7ee0d6116c91dd11fe34db275070462d86a400221ca271eb6f56304073daf6"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0189.exr",
+   "bytes": 471483,
+   "sha256": "6bb7c5a3aabbb10fa50b29c168b2e84d623343d3904b69065a74d512efd1d337"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0190.exr",
+   "bytes": 476306,
+   "sha256": "ed8ac6f596786b01f3036e15e1cb9ab8e6d024aa958c3a6a51aaabcba136bd66"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0191.exr",
+   "bytes": 476391,
+   "sha256": "142d0786a5f8e00507a9135fee7105968d7358636201e34ae8241ba0d52affcc"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0192.exr",
+   "bytes": 476545,
+   "sha256": "1f003e80b45f22401d19e3643c2c85ec662e6d697fe50ecc51397dd90703aca4"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0193.exr",
+   "bytes": 477777,
+   "sha256": "47402cc50097a5acd366e8cec06ef6bf02cf7a4de43089d9f386ce59225485f2"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0194.exr",
+   "bytes": 479135,
+   "sha256": "4db6fb298352816d29d36bbafd1a297a2add3488ce5a3634d74852c472c5cb5a"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0195.exr",
+   "bytes": 481526,
+   "sha256": "cd35336594b392c6db422ea68b8536408525d5bb8be6c03dfe3851662d4bea73"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0196.exr",
+   "bytes": 480878,
+   "sha256": "6296d88aa8c0c4c5b46c1ca3ee3d843abf7b0ee3bc4c658638989b2c69ca996f"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0197.exr",
+   "bytes": 484579,
+   "sha256": "4c11a500af5bdf70488e0c5f893a59095ab8ddd4faac31eea7012b8ae7d64cd8"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0198.exr",
+   "bytes": 489431,
+   "sha256": "81137ca8f63f7dc1dfaa90111902a865380fddbe266ee0eab2be79c79e2ef79c"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0199.exr",
+   "bytes": 494051,
+   "sha256": "090559043c8b0a4a3ac4b589018220e8841cef7aabbaa1421e7da5f680a082e1"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0200.exr",
+   "bytes": 498402,
+   "sha256": "12b14507ce0f0d6c7ddf7ed4132ab4e627fe81c43d89efc710724b89bb9f2e26"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0201.exr",
+   "bytes": 503971,
+   "sha256": "c01e2733d5bdd57a66a35f31cef870f4a2d531a8c894660137eb7e7441dd0256"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0202.exr",
+   "bytes": 511185,
+   "sha256": "e62ec10d8ba04adccf21c77c022615394d34e7afcc10e3810d7c62375afe3e7b"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0203.exr",
+   "bytes": 515666,
+   "sha256": "884bd894a30da9a81a7fabb6da39cb76a1a867bba8359226817b571b754027a4"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0204.exr",
+   "bytes": 524395,
+   "sha256": "c43c20e2c7eaaeda9d5e21145ed1f311d5b62d9d6dfafdfcd07a489f5d47bcc8"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0205.exr",
+   "bytes": 529652,
+   "sha256": "a63ff7f9de728fd4f9b19efc1ac72a5d09583ec7d3d8ae64139c86b02fbe22ba"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0206.exr",
+   "bytes": 537158,
+   "sha256": "02878225b3c282179eb0414fc61f614f8d1f915f7d0bab3c8c8201f2da36da62"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0207.exr",
+   "bytes": 541148,
+   "sha256": "7120f27510812fd134f6499fdf205eef4047accd1cd69c21c9bffd501656886a"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0208.exr",
+   "bytes": 546098,
+   "sha256": "409353d09088d18c75172f02ecda0cf7089c7e0bfb9b5733460aac1ef60e8934"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0209.exr",
+   "bytes": 551254,
+   "sha256": "61cd9015e5fc19ba61ff2ccac4f8237d9eb3b6a82e484611c7fbee82a5c67d8a"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0210.exr",
+   "bytes": 554817,
+   "sha256": "fcf44d51bad3521d8bb2483934b5bf636e43879578ab77b4a9808379e915dcc9"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0211.exr",
+   "bytes": 558967,
+   "sha256": "8325f0fc6ea05566f74ab52281bb8bf4c052368e3c86d54214135d3cabf9da8c"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0212.exr",
+   "bytes": 561054,
+   "sha256": "31bb8d4c75c5afdfbc0f69a678058d54e9e059883bbca34305e3823f87dc5374"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0213.exr",
+   "bytes": 562264,
+   "sha256": "b24c740bf1509e2308d7b46c6c6814ee9b2151902b92be5a7dd28f0423cd48f5"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0214.exr",
+   "bytes": 565513,
+   "sha256": "ba424b5465bd678d94838d83bb10f48aff6f9cd8eec0d2f76f644ee25561f3da"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0215.exr",
+   "bytes": 568370,
+   "sha256": "0b7c449156f6be56b92223eb063a8e5bf8c1def2342504ed76e042f4f4943dbe"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0216.exr",
+   "bytes": 570143,
+   "sha256": "798b1872f670e0c4638a4de53f98e62bfa4b6af40c597571f0a367b268bc425d"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0217.exr",
+   "bytes": 572178,
+   "sha256": "847892748f6bb48b7d160d02d60afbf9203de1d564635e35c88c2ba90676e6a3"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0218.exr",
+   "bytes": 573391,
+   "sha256": "62abf9dae79826fcff3bc2046191560a31d0fc20e32c12e4d75e26157e88941c"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0219.exr",
+   "bytes": 574566,
+   "sha256": "9b5c82d5fc0ad0a6e07f315ce628f80725172912773452f1f99236030b98292e"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0220.exr",
+   "bytes": 577139,
+   "sha256": "1ac7d243183fff7d31cb8a015f2c6d23dcef1f766aec8148a0de63b88a55b5da"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0221.exr",
+   "bytes": 578036,
+   "sha256": "cc44fad9a40fdf97d045effc041dc808efde906ab6e1e8533f69fe2b90f6eee4"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0222.exr",
+   "bytes": 577084,
+   "sha256": "794809ecd6fe327d9118f5772c31c1d50b3f2affaf4a57749e72583102579fa0"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0223.exr",
+   "bytes": 578358,
+   "sha256": "7ca4e0271d79f5db52f1ae3a036bed26fafb5769f41f5d35a7aa15efb5e2d198"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0224.exr",
+   "bytes": 578168,
+   "sha256": "bcb91dfdc441f3c22c4fe2629921731ddd142eb64d72272afb97477cebf01632"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0225.exr",
+   "bytes": 577763,
+   "sha256": "f4b2dc1a72b6aa76b55b48a9df32789abcaea20ec17870a34606ae327ce33c07"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0226.exr",
+   "bytes": 577143,
+   "sha256": "4b45b0fcb73c719ebb80e3aa0a0a68715a1b58e3eb2fb9d9382ccf4841dc384b"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0227.exr",
+   "bytes": 576958,
+   "sha256": "b86db008b32c806cc295a624d11c27181c12578d749804edf47911198dc3bb82"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0228.exr",
+   "bytes": 575771,
+   "sha256": "135ed890d9b86d7fff5e2e76a09bd86d78d0a74b4dc8a3c9677c9ea87170edf1"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0229.exr",
+   "bytes": 578466,
+   "sha256": "a2b9890431e9fe7636f44cb02e419ea2bf99fd464af6a5ee40488d0232cfb61a"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0230.exr",
+   "bytes": 578175,
+   "sha256": "d3c511e1ff9ab2f336c2e306cd4ec641716bda7ede608685e5085be90e215b35"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0231.exr",
+   "bytes": 577502,
+   "sha256": "94137ad4cfa06ae21a558cb5085b1d622fd2eedad0d8fa7a8c5f5d0aec7aed80"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0232.exr",
+   "bytes": 576596,
+   "sha256": "75c966a854fc6039605cf2b458134512066d55106ac54c49f1f0f9feb260bade"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0233.exr",
+   "bytes": 575621,
+   "sha256": "18e6aaa60cd8c2819b0d91ed45e9392e1cb7df4a9b4fffb28a651084a57c0555"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0234.exr",
+   "bytes": 576850,
+   "sha256": "1c86515b2ea6e0765dd9e2f8ce3c4c1c50021ad4b1a85342c8fa3f9829ab3c3b"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0235.exr",
+   "bytes": 577494,
+   "sha256": "c0645f4af8f47685f7a76225eac15194794ff68c86e26f3cc90e04fb394dde27"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0236.exr",
+   "bytes": 577787,
+   "sha256": "964c12a982cb58c1bb66d1d410a731cbc00f6667878d3860576c8654e4b8641a"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0237.exr",
+   "bytes": 577712,
+   "sha256": "acbf7a5e6bd66cf7ddfa2e6a18238bbfa7382c4c0fe0dc5699bf7a344ac29d8c"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0238.exr",
+   "bytes": 577831,
+   "sha256": "b94a7ed3aed30c35ac490855acc10747dc8ac1598013344da59e5a80b1c35b5d"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0239.exr",
+   "bytes": 576953,
+   "sha256": "f73f6078c764c10eadd0211b33ec577b6b985412413315390ebc978057710145"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0240.exr",
+   "bytes": 575387,
+   "sha256": "6f763425c66baaa6ec877438c916d7b2c264bcbb8b82875a2d77ece84feb1659"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0241.exr",
+   "bytes": 576534,
+   "sha256": "292cbe021873762976c1a44e63300fbde8ed755d19ec4c5188d635e66daae1e0"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0242.exr",
+   "bytes": 575388,
+   "sha256": "12379a13a9aca3037e620af93f4d4e7e90f2c64c71fb369f19be25ae086a6b93"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0243.exr",
+   "bytes": 575035,
+   "sha256": "46a634dde57cc342e146d2a25237b1dfdb76bc74b26245dc7f058b2a3cbc57da"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0244.exr",
+   "bytes": 571948,
+   "sha256": "c7e51c2846e38b3c8dad9500890c7563f9a9ae1e5071a5868d31a01b18845061"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0245.exr",
+   "bytes": 572283,
+   "sha256": "94653e0a6d234df2fb3e2c31b32a10db78d1496df0009bef7c159a83764b533d"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0246.exr",
+   "bytes": 574064,
+   "sha256": "8fcac4da80545c39f18f3dc5d538616127d6974a9b121358c3d5f496ec84b9a7"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0247.exr",
+   "bytes": 573158,
+   "sha256": "174cadfb31f07fd09796c6958f5d9a4421c8293db76dfedb2f5ca8e7619b3599"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0248.exr",
+   "bytes": 575084,
+   "sha256": "70d8e223978ff8fbeac5b4b7354c28bdd256a80152a8978447afbf52c766d240"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0249.exr",
+   "bytes": 575223,
+   "sha256": "a878a82b8f1c143a7de441a3b6474e898e5d247269b5025aab7cdfa432a0e441"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0250.exr",
+   "bytes": 574727,
+   "sha256": "746d52c64377779b3fc092f47055e001be6307c66e9be267348320fc97e8f316"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0251.exr",
+   "bytes": 576153,
+   "sha256": "bc6d8c332ab88ef84760d61fc645bf3cc0a32247108790619c7ca92b0b6b0ba7"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0252.exr",
+   "bytes": 577606,
+   "sha256": "c5e1f4948b06ac4a1c62f28686be373e788fb2b2083ff5078ccd2fdbbe07f686"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0253.exr",
+   "bytes": 576993,
+   "sha256": "d6424d6a6c781784876c93b1f971ccbcd0a32c11dd86d9b70f4add228607b23c"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0254.exr",
+   "bytes": 577711,
+   "sha256": "d8bd91c3b0c2b162fd7d74cc9a4540eae1277ba49132b21de1b63017bd0f86dd"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0255.exr",
+   "bytes": 576738,
+   "sha256": "987a43949b54ce4aefcad6b43b144388b25e7320208f82e9172118535639d64d"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0256.exr",
+   "bytes": 576198,
+   "sha256": "039ca7992e10bfba9c076a2be356547a184a59ed9a27e1c465a1c2f7e394f12c"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0257.exr",
+   "bytes": 576907,
+   "sha256": "248c3acc04f96984f181ac85bc08d086017176c6b8b826e64ae1b178f5b1cd3f"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0258.exr",
+   "bytes": 577009,
+   "sha256": "888c12f5d75c4fb25544a85ddda20f6e82999bfa435fc85aa2d35ca0c09b8497"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0259.exr",
+   "bytes": 576710,
+   "sha256": "b5e020272187ca24801939f134d92b2248d37d3fa672d809fec56ae702c7dfd3"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0260.exr",
+   "bytes": 576481,
+   "sha256": "71537ef37a654a1111d220d80a19b4a2f4a0f61d450b6abd6597ff7be4c41cef"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0261.exr",
+   "bytes": 579838,
+   "sha256": "fa40506eb5543ed2b5c2518759dee7c018f8bb677f5e85d4d3c31618d55176d3"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0262.exr",
+   "bytes": 581849,
+   "sha256": "b97ae64155df299f06eb624f258b62702698d9485572d87ac8d94b9f3f2a7549"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0263.exr",
+   "bytes": 582746,
+   "sha256": "a449db7437c024fb3095a32984f815654d576981546446a910487e533ddfd868"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0264.exr",
+   "bytes": 582972,
+   "sha256": "f6cb2e44e799a4f2cca018cdb4d6d851816874786aa934b2bc481a3dd09444a6"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0265.exr",
+   "bytes": 583063,
+   "sha256": "18ad09d64d2cd6b0400b849963fcfa7fde3b7120cd923be3df18d3da85abefd6"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0266.exr",
+   "bytes": 582854,
+   "sha256": "fe5b6169a266eba5593fb1692caa03051ccb75af23159b59f64562a04a6640e2"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0267.exr",
+   "bytes": 584028,
+   "sha256": "823aeba87fb5ad2eacb37a629374a9467aa0bd659e31511e8952dfb164453fa3"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0268.exr",
+   "bytes": 582929,
+   "sha256": "dcdc6066ac7abfdd7062c71d107849268cc882a2bfc4d02cc26e1132ae9f12c0"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0269.exr",
+   "bytes": 583561,
+   "sha256": "0429976d2e2d3c51ec87a2855f26b761715a75e632deb5517c1b1a190bfb091e"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0270.exr",
+   "bytes": 585020,
+   "sha256": "925eb642e9df11f8469216b60bad271b0d6099cfc9a9f60d7acd71f6eab6f8a4"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0271.exr",
+   "bytes": 584076,
+   "sha256": "1e63d1656e4a65c9d9c51e4b2902ef5ac52e444a5a2a850f367f9574659f398a"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0272.exr",
+   "bytes": 585671,
+   "sha256": "a95a92345e3c449d539e85d6b3d14e9e7e07d8eae8444d107d192bc6bb5b2cff"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0273.exr",
+   "bytes": 584046,
+   "sha256": "c979bcc37ca4ddcb090770615159167593b296c7eee96161d453ec3c91338c60"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0274.exr",
+   "bytes": 584742,
+   "sha256": "18e71d81b46720164e2d1a8fbd0aabca25c225b647e75d6c2be9f8e89f98e932"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0275.exr",
+   "bytes": 583935,
+   "sha256": "e8594c6ed867b1c180a20a5daac54e58124fecbde5bbc9ac3c4856f1d88fe97f"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0276.exr",
+   "bytes": 583102,
+   "sha256": "9fd7992322e03cd02dcca2c9e62291387089674fd1a89c5b07698c302c0a6b07"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0277.exr",
+   "bytes": 583548,
+   "sha256": "9eaaf58ec260b1d8369a2f286cb4a7488119fb19f8a9a6734bc3e204634c6dbd"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0278.exr",
+   "bytes": 583984,
+   "sha256": "3a81d6a8dd59883709998e4ce8ad72e3f60c4cc1880284eaa2f21d12fc34f568"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0279.exr",
+   "bytes": 583117,
+   "sha256": "e5a8d0fd2c76aca15e6b181794ab70fec7ef3d0c39acb6f111a7e09e94fe2625"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0280.exr",
+   "bytes": 584264,
+   "sha256": "24de3750d768394e93c1e26b3298dd71b2240c5a80218ecf526dfce507a34e34"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0281.exr",
+   "bytes": 584302,
+   "sha256": "2143e43c9a52fbd22fc7905b8f305cf73ff99ea0f855c52fc40a0f3bf21c34e1"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0282.exr",
+   "bytes": 584583,
+   "sha256": "50ae335a40b6565141ea02d7fd9e702e0bed0f127a28e3d4a25221346c689fb5"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0283.exr",
+   "bytes": 585546,
+   "sha256": "f91688a36f018405591fc2743324e43a6d3dfc871fa63a66dbd28527f8c10311"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0284.exr",
+   "bytes": 584565,
+   "sha256": "96913a91b9be58d2d562f7ab991c5a06b5951f927c34ac196764f8a1b99a90b6"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0285.exr",
+   "bytes": 584163,
+   "sha256": "0c677bcb7643044d36809fa4f9a51095e78e302b68d43f4e681982af02eeab4a"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0286.exr",
+   "bytes": 583959,
+   "sha256": "6a713b379016827dd2a829235c839f234a2ed7583a39267991c2c00eaee3603d"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0287.exr",
+   "bytes": 584185,
+   "sha256": "a90bf3fbb0b122f521e58f5788dbe12ec7f29d0553e8874bb054aa9fdf57f064"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0288.exr",
+   "bytes": 583318,
+   "sha256": "7ff5079b3cdea73a393885376d4a7d396dea33a4475b1733d4ae2d777c7eb6a7"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0289.exr",
+   "bytes": 582841,
+   "sha256": "1638cbc87d340070b076a37dff2e954608e14e05a3d49908c55ef9fa79ecd0a2"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0290.exr",
+   "bytes": 584230,
+   "sha256": "53d5980263b1cf7c874badb8b32ac082f26dde8b6ee1c6527bff7b093788c171"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0291.exr",
+   "bytes": 583805,
+   "sha256": "2209730d27a2820f9f0e154e18bc893835288d586925883d48560a74f8900efb"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0292.exr",
+   "bytes": 582895,
+   "sha256": "aea13ce9bab2d046cb30a596a6ffdbcf47187ab2ba1bf10f8ce70462ca9752b4"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0293.exr",
+   "bytes": 583018,
+   "sha256": "376f97e17f0be73523559c93bed577d16354b8a16608f991906aea5c42f1a16a"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0294.exr",
+   "bytes": 582453,
+   "sha256": "409ea0777f46c27a5c5fc8e203508848266f5aad57d6f71d62f2d4691eb4c34e"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0295.exr",
+   "bytes": 582777,
+   "sha256": "84f83fcbc41026cf9a16e2f4d6a62349e924f68bba08c0e595d6446de6c7fecf"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0296.exr",
+   "bytes": 582312,
+   "sha256": "e0418c47f97e8e421653e06a18d7cefd3714f65e3172837394d0da876af3ebcc"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0297.exr",
+   "bytes": 581268,
+   "sha256": "dfccc5e469e5e8f746a76637e4c8d84a9f7f31a81976bbfa060d198f0c86ee1e"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0298.exr",
+   "bytes": 581712,
+   "sha256": "fadc9c0a826c76473898b0ad0c694ff748e23f7d69aa9eb7452bb1b0025cdacf"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0299.exr",
+   "bytes": 582091,
+   "sha256": "a0975a0151f9f3b0b4b9fea39be920c9f1bd719ce52e1ee2ec2be3a5966e6acf"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0300.exr",
+   "bytes": 581060,
+   "sha256": "9d207d6f155c050624dbe7096c3856c2c19b71d80545599bf23393e2822b9ee5"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0301.exr",
+   "bytes": 581379,
+   "sha256": "63e72666f08ed50c3b577bdf7399cb4c5b2d122c26498fb339179a5211f835e8"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0302.exr",
+   "bytes": 581709,
+   "sha256": "1c7f5625f0f6acac806bbb8145269e411004398724aec2f2b4231fd4da73ea54"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0303.exr",
+   "bytes": 582265,
+   "sha256": "adfd5b4baa9ab4fc6dd8a17dc3d0fc934953b1279ffdc69570650cda503842bb"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0304.exr",
+   "bytes": 582163,
+   "sha256": "a836e84a9326243a5a73758337079e46f24f13f0916af8d6ea64081522e098db"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0305.exr",
+   "bytes": 582527,
+   "sha256": "0eff604d528633dde6feeed11ebf310c9cbc93a5e3435e1ec962356017822eae"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0306.exr",
+   "bytes": 581982,
+   "sha256": "7d25c2b2676ac26576002c4af9549ae2ca24f0415746ed76c5919cdd92948085"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0307.exr",
+   "bytes": 581167,
+   "sha256": "aee2fd3b4ec3c41dae2caa2ab6de97511c2f6002d21d1a9b6ec8f9736147fc85"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0308.exr",
+   "bytes": 581205,
+   "sha256": "9b598a32db0ee603569ad9834dd930f4321563c286e16e865a81786521cec781"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0309.exr",
+   "bytes": 581246,
+   "sha256": "3b1fab5f0ddffef7d767e49d1ae4f19e66d15c11aed9625a80f8ed3927e35aa7"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0310.exr",
+   "bytes": 581635,
+   "sha256": "ff90c16d4e4fc48081003e4eab6b3344ce35c4ed671bf89734d19718b04eb762"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0311.exr",
+   "bytes": 581513,
+   "sha256": "c7a96075ef38730f11279d85191f0b5cb2d5a8c2de0c96fe310ca8c58822e371"
+  },
+  {
+   "path": "04_render/SH020_Explode/frame_0312.exr",
+   "bytes": 581113,
+   "sha256": "fd72cd864728ec7c15ce577e2914b70763f6b1876c37cc9b7eb13405dec8bd56"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0313.exr",
+   "bytes": 826261,
+   "sha256": "c9d694656041afcc6b02a3efcc98f610d527f3bf5a62fcd68b28ddcfbd2e633d"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0314.exr",
+   "bytes": 826369,
+   "sha256": "16d7fcad9f5f7296a962b7567f6997f3e818cfe9ee6d3bcb19a191321f3c4ec0"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0315.exr",
+   "bytes": 826665,
+   "sha256": "2d594ecda0f10033dd0d04edc626a425332bcc0a067509364110af0068121419"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0316.exr",
+   "bytes": 826915,
+   "sha256": "241b0a8c2fa4904b483033db046141767f3028cce2dc21840a383a2f139c5e08"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0317.exr",
+   "bytes": 826459,
+   "sha256": "8a200a23d73309bf0e4966353daebfd582856f24aa4f7739183c6a0bce94f8dd"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0318.exr",
+   "bytes": 827168,
+   "sha256": "e5168f558d238642d87c1fbe52c4c67232180c9ae9fb523198b3615b573b0108"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0319.exr",
+   "bytes": 827951,
+   "sha256": "518c018b5c6d7173c577071ca4c9c7d6e38bfc3a3632dc810d9c233af8836cb6"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0320.exr",
+   "bytes": 828292,
+   "sha256": "1806ed2973edd65802a30a60aecbfbe97cda2b307ad46f463734e9043edf5f22"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0321.exr",
+   "bytes": 829825,
+   "sha256": "bf9a2e05edf9dace16a1e7cd7b6a60fe9738dc1954107bc8504d427ac4d926c5"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0322.exr",
+   "bytes": 829751,
+   "sha256": "e1a5d4ba311e8fe3e4c95d6378e9e399c31afa28100e93961eaf22f9d7e9d818"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0323.exr",
+   "bytes": 829617,
+   "sha256": "d12c69919f2bfe5dcda90722b474c4cbd2fe5baa1d3b1614294d2e196102ae1c"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0324.exr",
+   "bytes": 830442,
+   "sha256": "10eae82fefdd03a740f73fef234067c079649d2a12e17496efe1377171919adc"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0325.exr",
+   "bytes": 831533,
+   "sha256": "86a44367024b2aa6b3a52919da34456d415ebb80f53f34c1dbcdc129dac29cc5"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0326.exr",
+   "bytes": 833057,
+   "sha256": "35f1f30538590b600f2243911a4066d726459b9ef9041d85617936a008f4b04e"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0327.exr",
+   "bytes": 833447,
+   "sha256": "295e3a598780598f84d2b00cf799ba2e0b890728053015e40743fd8e6492714c"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0328.exr",
+   "bytes": 835098,
+   "sha256": "3a69610475ba5df5488ae025f7532e46949c009688293cd2e5b8406429993dbf"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0329.exr",
+   "bytes": 836275,
+   "sha256": "081a47451844c1be03fa8cfb19d91346f2a3062fda38b9d695cf0f2e0e57d00b"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0330.exr",
+   "bytes": 837604,
+   "sha256": "0faec9fa35ac88e48c8d39df709eaed9f70529f917aed843c3a411acb076be8e"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0331.exr",
+   "bytes": 839745,
+   "sha256": "4253649478c76a2f246146b3e3234df49f6675d16dc31e1abd16f84887424fd3"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0332.exr",
+   "bytes": 840078,
+   "sha256": "239fda17fa45949320a8ffd6598195b68b5bef06bfaa49fd76993b59ece36ee7"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0333.exr",
+   "bytes": 842266,
+   "sha256": "3f038b575a91b2713a3f9f298f665ca429a6941799cbffabcac62535c12ebd32"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0334.exr",
+   "bytes": 842580,
+   "sha256": "5f59312ae7891ede3c1bc68608827c252b8991447509647cea2f259000a5326a"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0335.exr",
+   "bytes": 843575,
+   "sha256": "0f78c1cf2fbc444a0f6bc6434144191d3b1fab3b0d765310cca25e4bdd73a970"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0336.exr",
+   "bytes": 843417,
+   "sha256": "e44fd7d7e6c238cd1edadaee754ead94371fc15076c990be1d5cd9531cb4f3d6"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0337.exr",
+   "bytes": 845117,
+   "sha256": "6c732be9e5874f81ab78a9b667e285801b5bbf1d038767dc0790366a362256c0"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0338.exr",
+   "bytes": 848145,
+   "sha256": "55856b579c56a6ace2705048b462173ba7ece1d70ed38300d4e2cca70713f1c2"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0339.exr",
+   "bytes": 850557,
+   "sha256": "3bac769d1353328954ee714e88d7056075c55cf8c098376a40ade4b98d3e7a11"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0340.exr",
+   "bytes": 852800,
+   "sha256": "ae108c7fd6cb30011f438a73b1aa750c5f1ad8e4930ac747b49d390dd647813f"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0341.exr",
+   "bytes": 853678,
+   "sha256": "a3e7119858664f5cbbb53000b1f2f61200488f7fe4dc9ffb654ea2f7ff39c294"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0342.exr",
+   "bytes": 856531,
+   "sha256": "55c00648628cb379031473882b4fd547a851f48f72890d23d2a9fd87e6295d6c"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0343.exr",
+   "bytes": 858567,
+   "sha256": "ff43a41089e588470ea837bd11dad72afb41343d4dd6b1cf91587c6654337edf"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0344.exr",
+   "bytes": 862809,
+   "sha256": "cb76669bcc5611273c1c193b3aae0b95bcc09817a21b818ce0dce1e4afdfd3ea"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0345.exr",
+   "bytes": 864884,
+   "sha256": "42c9031aaf1e90a1bd9997e5a46278fb20876aa0246f7f6c6c0c0f2b2c85b3a9"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0346.exr",
+   "bytes": 870584,
+   "sha256": "af101cbbbb17b3fd21adef361a0242636f314c11c61381acb4fd64688193bce3"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0347.exr",
+   "bytes": 875146,
+   "sha256": "e381cee1e5ba268ef69dd1c8bc9edb66fc349c01df5ed78ced6b42ce801b412f"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0348.exr",
+   "bytes": 880906,
+   "sha256": "9ee339e7d662719382d8200b2297137a977a4ae418e8179c442961d5d06a1527"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0349.exr",
+   "bytes": 887581,
+   "sha256": "d0fe6569dcdf1a34fd8bd002a52a9e2cde2522189f0dc98981b0c2c68b2203ac"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0350.exr",
+   "bytes": 894244,
+   "sha256": "95cd6d2dad311f851b8c57448aee589958da8a52a59feeec3d05e998d79509f1"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0351.exr",
+   "bytes": 901825,
+   "sha256": "737876bae3cba99806c56a65a1870dd1f847ade55b659de8b215f5f332424d7b"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0352.exr",
+   "bytes": 908306,
+   "sha256": "4e1bd32962f99439fc8ccebb69b63829ec90d454c2fa51f170dcaec834802dc2"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0353.exr",
+   "bytes": 916645,
+   "sha256": "fe4e26e99aebbdb207bf6f0b86cbae72c22c48d3eb796b92cad323af2937feac"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0354.exr",
+   "bytes": 924527,
+   "sha256": "f635d5a31b4cf7ac96154ebb401fec70fd111179d3f5521d890579e1b08e64bf"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0355.exr",
+   "bytes": 931525,
+   "sha256": "e54dd57f470bda28715ec534913e18d2d7b68c8a8d15bc86246eb9ebc78ec9d5"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0356.exr",
+   "bytes": 940571,
+   "sha256": "56e4d00e6e4e56a02d3bdbe0a19007a4f7bff5a4933fcb29331e6646245001ea"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0357.exr",
+   "bytes": 947827,
+   "sha256": "1fb0fa5d479d0a4d3b6eee91e9286941dfc1fb1f176add66c1abfece78bf51ce"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0358.exr",
+   "bytes": 953243,
+   "sha256": "e9360481805f2db0f794b59398ef4d1f16f3c1ee73e6f9216f54a2c9c2ca943e"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0359.exr",
+   "bytes": 958301,
+   "sha256": "0666477ccf9af1fd68c13063bceb26c9d542e5afd4319170d9f4cd7185ef4c72"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0360.exr",
+   "bytes": 961846,
+   "sha256": "d6676920790db648e8596266d7d30682647d35047d3bc52db299ed9259f32f9f"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0361.exr",
+   "bytes": 965877,
+   "sha256": "d11b7e40e711d1bdc202287e9d88cbd4afbd9a095191199bbef7d65c621cc2c2"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0362.exr",
+   "bytes": 967111,
+   "sha256": "7e80107a1554825961c3e1dff38a058573a84085c59ffa3ed9c3d619b523a0e2"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0363.exr",
+   "bytes": 972284,
+   "sha256": "0b78bdcd00d5fa35d576b597e6f38170784fbf3d390d35525ab8c6a43b5ab8fb"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0364.exr",
+   "bytes": 975718,
+   "sha256": "df70c19c85470434439baddf420e6a3f2c9aa2b27d60e67e16ad0fe00994d6ae"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0365.exr",
+   "bytes": 981199,
+   "sha256": "3581f3cbf7fba0c2df81bfc1058a782b647e6374f7f243ae2cea990d43935bd0"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0366.exr",
+   "bytes": 984133,
+   "sha256": "5d9788cd3e01d3d71c0d92ca8b3d6e74a35dd0709d8a6a4db63fbea225c495c6"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0367.exr",
+   "bytes": 988627,
+   "sha256": "90dea8ee1af295863ea795e614f6377455bcfd45dc04d84fc0bf155c70ddc450"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0368.exr",
+   "bytes": 985778,
+   "sha256": "c30ec0d7ab8e930ad11fd81549f0ce60a136834bca79425ee0d82010a7dcfbc3"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0369.exr",
+   "bytes": 985761,
+   "sha256": "ab7134ff778cde5fe8f6602b75841b96215d749bd066694d7055afa0c2a58546"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0370.exr",
+   "bytes": 986974,
+   "sha256": "c01e227b7a5bbcd1e4dea37f3b0bf0204a61075d6243afebeb4d2d45175f8a28"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0371.exr",
+   "bytes": 997191,
+   "sha256": "b93ca45221c315192c2ea28f271088efc72d0b8d9e8529a240e3eb9a89c75585"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0372.exr",
+   "bytes": 999326,
+   "sha256": "a8bf2dcfe2db91d9808dc5e17539c426a56029dde00398bfffba25c1d614c2a1"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0373.exr",
+   "bytes": 1000725,
+   "sha256": "a59364f7263cc2bba0d9d5230748c72768ab78ea02c2da112ace241b79549074"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0374.exr",
+   "bytes": 1004650,
+   "sha256": "d8b20d986aaa7aecb583d44f7c957a5e9115590d917b5d3cdd0771876e0181a5"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0375.exr",
+   "bytes": 1007854,
+   "sha256": "af1c1210b29118700458159f8df204af67b8d1c5b6e471d4449d670b930d91c0"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0376.exr",
+   "bytes": 1005089,
+   "sha256": "a8018620726c8875ee035607f227b045472b2d8bf7adda035d49a9d0376c8308"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0377.exr",
+   "bytes": 1004251,
+   "sha256": "95aa73d9fe99a4b05d9aef3604d5d4428970e0cf89e9f72a12b10fc5cc74b46b"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0378.exr",
+   "bytes": 1000266,
+   "sha256": "1b814177b1fc544b8e3f02fd6ad252036ca3f227ac4f66023a52efb2e13c4873"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0379.exr",
+   "bytes": 997388,
+   "sha256": "fa7178e4a7a76904f6062328fd38531819ebbd410522acfa531f604143ce3fb9"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0380.exr",
+   "bytes": 988637,
+   "sha256": "0fda2f7f07cc053e1bb274e3df3024b1983fde305b2f3a61bfcadaff82fde391"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0381.exr",
+   "bytes": 982624,
+   "sha256": "1180846803a16dd9ee5c689850a93456f6422a07fa2141560b1b51ff8355ee2c"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0382.exr",
+   "bytes": 978105,
+   "sha256": "d4b92222d777d2e495292804798e75358eedca8a355ef433528cb8750b4723a8"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0383.exr",
+   "bytes": 970151,
+   "sha256": "59eae398868a291d97f5420317fdba0ce3205c56a5665f9e2f6cee3d8d8620f2"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0384.exr",
+   "bytes": 961646,
+   "sha256": "56a6095d70b1681aa1030a5a55522a365cba84384fec77e609aaf474b82748e5"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0385.exr",
+   "bytes": 956697,
+   "sha256": "11a41ac81e0d8d589ec026036699cbd2bdb8c1c6bcbe80cae017b4a63789a18e"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0386.exr",
+   "bytes": 950121,
+   "sha256": "cba2d6c597f36a3635a928908859d6f4e36f22062836d3187a0b80631ca7e039"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0387.exr",
+   "bytes": 944126,
+   "sha256": "27a4a980743d2e937677bec5a6171d2719c80cb6469e5baf4e047cd675f11a59"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0388.exr",
+   "bytes": 937518,
+   "sha256": "1c069e8716595e22ae782a514d0cf5fe8a42ce8839c9d5247014488b26b67040"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0389.exr",
+   "bytes": 931010,
+   "sha256": "9ff1033d7df0a104561bd671378784ed73d76e311a974de08add3ecf3788ee38"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0390.exr",
+   "bytes": 928038,
+   "sha256": "8568dc471e7ac50615aea8ae5b3d8f1be70f3fb2feb805096560ef62e8a9991d"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0391.exr",
+   "bytes": 921281,
+   "sha256": "bfe4339fa4355a6352ac7af902556ee63fc2502ae7b052a3242dbad68ffc4133"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0392.exr",
+   "bytes": 917922,
+   "sha256": "a6698a23cc556a405efc093529e6e7d6e0c7938048946a6bc1fb302619795dac"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0393.exr",
+   "bytes": 915330,
+   "sha256": "031140977db014be0af806cdc3d5b8a13ccea2c3b2553ee7f5d0d9e22c89c6eb"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0394.exr",
+   "bytes": 914316,
+   "sha256": "bff2eea3024fe9dbc8577059a2282d11a3b4cb04ec0912e171de6035d2fd237e"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0395.exr",
+   "bytes": 910217,
+   "sha256": "5f78713b9e3405eda013011d103b4ea3dee3ff67574f1a69b0f8d454fe1a71a0"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0396.exr",
+   "bytes": 907633,
+   "sha256": "152f9f901cc2d9e2cd0958831921236a701f91fbce49c67227392beaac239a2b"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0397.exr",
+   "bytes": 900872,
+   "sha256": "5c00c0519d678a892bf1b2e993ee82046f12ece1dfb39a056d1aae8ad247548d"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0398.exr",
+   "bytes": 896203,
+   "sha256": "a90ca83056deb038d5390d3601227df9b28d11f528c12760924dabb5ec777ffd"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0399.exr",
+   "bytes": 897545,
+   "sha256": "047565b7ed369bfb1002864e8b7d3fe175ccfee396b7f0524e68fa0ab1e24763"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0400.exr",
+   "bytes": 894150,
+   "sha256": "a0613b3af2609eaf39b8eaa59d131d7b584567865738f6fb5d6c7090d16c6b38"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0401.exr",
+   "bytes": 889328,
+   "sha256": "d7dc7fa210e6732322c84a8e111dae20bc9547316162b4dea83f3d44f16c324d"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0402.exr",
+   "bytes": 884965,
+   "sha256": "f642f2ed05ee1c6957e29a914d8881e1479959bedcce0f64933402e30c9146d1"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0403.exr",
+   "bytes": 878146,
+   "sha256": "841ce4f7beb1b3a9cc76651949173ff1808739160e0470e05cc5aba1d97b5e95"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0404.exr",
+   "bytes": 874641,
+   "sha256": "e0c119a3c88ca9ec0319c78144f53e6749df47a631f0fad30e0cf4065fe6d8b8"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0405.exr",
+   "bytes": 871441,
+   "sha256": "5c41ba611da931705732ddc7a774a817cb92a719c4d3b4c4ebeaae3256c48db6"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0406.exr",
+   "bytes": 862793,
+   "sha256": "58d408e933f43f18aff7ee3d37870c87630602cb9ee290f38309efabf0bbc4b9"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0407.exr",
+   "bytes": 857850,
+   "sha256": "602f1efe224603ae121669e3ed6204b83f1d02505461f1e89c28b6dc68b4131a"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0408.exr",
+   "bytes": 853286,
+   "sha256": "d9a07eb397986cb495808ef9a96b10b73a24a455aab2f5b15565508d8a130092"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0409.exr",
+   "bytes": 849177,
+   "sha256": "ee0edd0bb0e9f4bc31df4bd57ee1e5a6ba25c4d1af0681cd9580c7e1bdc722dd"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0410.exr",
+   "bytes": 843208,
+   "sha256": "377c938162e0c7ea6d93cf167ea7be7c8922dab4a148dd28aedcfb93fa7278fd"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0411.exr",
+   "bytes": 841993,
+   "sha256": "7dcec23b72943612bc1a336e058553d1bdd958072508b1f43981e46304b91ba9"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0412.exr",
+   "bytes": 836504,
+   "sha256": "cfa56b1866f97d35848800d976c2427567bebeaf7dfc5ddea4947ce019922459"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0413.exr",
+   "bytes": 833502,
+   "sha256": "2eb95717995f46795f5059a95c2ec7813e4518dc25be4e82e9b9f797584f1cd8"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0414.exr",
+   "bytes": 831052,
+   "sha256": "f160c41697096b895302285bc30b4607c0b140ffd77ce0d1ea60c4f5734f5342"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0415.exr",
+   "bytes": 830766,
+   "sha256": "ff20bf4adc79ec502f678fe78538f85e13246dadb34c84e56e25f2bbfd788e50"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0416.exr",
+   "bytes": 826623,
+   "sha256": "51ddb0f1d8cd2751b4ada6943f08c541b92374e6d48924a1cbfb311ab3262548"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0417.exr",
+   "bytes": 819811,
+   "sha256": "2512975dadee756088f4aa4503906e01050fb46f54603cab40298c4e67cbf8f4"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0418.exr",
+   "bytes": 819956,
+   "sha256": "42f74175359ef817cd98e0541b40b3b43fb514d823ea6f363a797ecf4cd25b36"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0419.exr",
+   "bytes": 817164,
+   "sha256": "d8c70433bc44bf7d747b5730f4ce29760414c819526c8e03c10c83a95ea6dbee"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0420.exr",
+   "bytes": 814871,
+   "sha256": "0aaf9ef62a26ce3541903027dd52249507d40d48e5612c9901ae326ae6d39c6d"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0421.exr",
+   "bytes": 811284,
+   "sha256": "c2584fbf6fd86b797e284a2a87e6bc400d02567de75f00704f10eb4ff282fd72"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0422.exr",
+   "bytes": 810951,
+   "sha256": "f1babc47c26dff9a9d1abcddefaddfe1133718ab69b5fc7d55bae94ff7259819"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0423.exr",
+   "bytes": 809165,
+   "sha256": "a6419856035a2d8786b6bbe6513bb6a90161fded00f27a987f21223cecbbb1c3"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0424.exr",
+   "bytes": 807062,
+   "sha256": "1a7181ce2c176aeec1e7de81a528ed7e6c8ed914c3fd1c13ef98496e8f1ba126"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0425.exr",
+   "bytes": 806113,
+   "sha256": "d7338302f0a9c76f6fbfbdc53f7abaacd8024e71053e1ea6ca8658e06de4ca4e"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0426.exr",
+   "bytes": 805508,
+   "sha256": "49f1070dd24c89632d1f383ca5551c3e92e128f6b8ea9cc121ac67b772d42917"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0427.exr",
+   "bytes": 802871,
+   "sha256": "1b29220ff3b4fc24c86e8040fc0f4d5d2eb830739ac349fb865317d814962186"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0428.exr",
+   "bytes": 800781,
+   "sha256": "e799ce574490c7d14239fa0186850cb43804f92742c51e1f6198204cabd5947c"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0429.exr",
+   "bytes": 800484,
+   "sha256": "e20be9cb7db65718b1837400ab70d2f0b75849a4570b89a7fca80864f25295bc"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0430.exr",
+   "bytes": 801299,
+   "sha256": "9ae03950e16b76a75aea290b3cb5bf5b7421f80e87397c85d0642e8cd671d78a"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0431.exr",
+   "bytes": 799565,
+   "sha256": "e078a29a5d47aff64757590d7b5524455abfffa6e5ea76c53270c89fbce84be5"
+  },
+  {
+   "path": "04_render/SH030_Detail/frame_0432.exr",
+   "bytes": 800096,
+   "sha256": "891ae6f786a4dba130511284fbfcfc35a188a5a2624569620d9ca06a753f4bb1"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0433.exr",
+   "bytes": 471601,
+   "sha256": "37969a9e8afac7332011097e490b1c03065043440d99b45e8dd309fa429027f0"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0434.exr",
+   "bytes": 471563,
+   "sha256": "32a22060ffd6070a3b14d2c422d4c965a48ada22125aa0694a2e0956a0a21da9"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0435.exr",
+   "bytes": 471873,
+   "sha256": "5657acaa620bb43edd06952cbed9718dd105739d9d96dc3affb2947a1b4370e5"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0436.exr",
+   "bytes": 472228,
+   "sha256": "583a9ea751b741ff5da258a5389bb92d4a7458589677f986fb4063fd9c144edd"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0437.exr",
+   "bytes": 473438,
+   "sha256": "175b0f1a34eaed784df097e3aa5ae317e6587e2e3ad92bf1343948b0788d8905"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0438.exr",
+   "bytes": 474136,
+   "sha256": "2d02f9361158dae67c30a0bc185587c0d71272b2bd41b5045d3721d178cc98c9"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0439.exr",
+   "bytes": 475387,
+   "sha256": "1c1243efb164be788a8ec4dae52b278dff5beb0cb03b6a066cfc2a2dd6a78c6b"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0440.exr",
+   "bytes": 477428,
+   "sha256": "9ac4cf52777e9f77aa8de69ee733fb80d1b43831d51595706d001de1368eb148"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0441.exr",
+   "bytes": 479615,
+   "sha256": "3dde05bc6c0580b6c073d09996abd262767dbe0238643be37399f82047ed8411"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0442.exr",
+   "bytes": 479437,
+   "sha256": "c953ff6c940a8dee5a56d1a367e0a5fa8002b13b22f0d18a40a4946865af4711"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0443.exr",
+   "bytes": 480864,
+   "sha256": "526bf16e53c32fe2d8d7017b8e6846db1a0e4c76a85a9bb2fb5f15fd63ee333b"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0444.exr",
+   "bytes": 483726,
+   "sha256": "76b64523a73f5826745dffdd904510d6777c3bbe9b96d7d0e6738de353887239"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0445.exr",
+   "bytes": 484895,
+   "sha256": "531852ba2dd7f818116e51bd76f808dfe0b59c95c63c2c84a4bb254e9bad79d5"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0446.exr",
+   "bytes": 487787,
+   "sha256": "3ba6ac7f4dd02db3f06ac6aa9c8d7c1894ca190db717e07ffe903edb1e3eb2f9"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0447.exr",
+   "bytes": 489038,
+   "sha256": "fcf29a26264a43d2efb1440d648fa3b30a60eed36ec6cad4b4ab777aeb1ca78d"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0448.exr",
+   "bytes": 490806,
+   "sha256": "7b0d9bd60a9bd63780fd938612a8c3ef36688f0e95d4427d1e03866fba72adf8"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0449.exr",
+   "bytes": 492241,
+   "sha256": "950f89687c7085dd4bc219075b7810ce18abe1a4cb4d6eb199f797110a221c9b"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0450.exr",
+   "bytes": 492151,
+   "sha256": "aa7ae1f82ce347fd42dbd21a44aaf7a28d8a48f08d8fb58de119268c7ced39d1"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0451.exr",
+   "bytes": 493692,
+   "sha256": "b4f38fe61eb94f75cf253a8eb27edf037706315e52012054439b956aa0354447"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0452.exr",
+   "bytes": 493207,
+   "sha256": "1be18640c8d076e1f0c75e86cf41f484230c0ec8e83d8026d9ae0184ca21c1a9"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0453.exr",
+   "bytes": 494019,
+   "sha256": "9f3caa6df7d0e87abd977aa3e7b3878c293de2f07d9b154c51999d12a76c80aa"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0454.exr",
+   "bytes": 492961,
+   "sha256": "ceae86b29f553c32b42f13f7b4deb2c88815937129df35f4ee0dc0966c01123f"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0455.exr",
+   "bytes": 493794,
+   "sha256": "aef6dc5259fd5a35415717ce0d589b2be07b9c0f16d783139f588540199420d0"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0456.exr",
+   "bytes": 494776,
+   "sha256": "bde58a69708a6bcfe830cc76527e5c5cba05136ae37c72954cf524cb31c98e68"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0457.exr",
+   "bytes": 494426,
+   "sha256": "b03ab25e2094bf1096372663619f20bcb4080cdb08c29f6093c1b81abadbe309"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0458.exr",
+   "bytes": 493588,
+   "sha256": "6b2e292344c0a72f70535d0c6a6d9c3122128186413f36a725f13812d4c05041"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0459.exr",
+   "bytes": 491344,
+   "sha256": "51531556891afd6e7657a4cdd68e7e3eadbb0b9d35446a4d2c227e7e607c4448"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0460.exr",
+   "bytes": 487990,
+   "sha256": "c4417125ab94f71343b857bafa0f2cde931e7a265089fffff5f01b3c2fa5a22c"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0461.exr",
+   "bytes": 484134,
+   "sha256": "f46f3592b9da0e8509d978242facd60d8a5f520587fab891dbd0382b1198c1ad"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0462.exr",
+   "bytes": 478692,
+   "sha256": "19b00ca20fefd969b729c81cc66017b411d74e9f347afee4209dfaca99d0da99"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0463.exr",
+   "bytes": 473305,
+   "sha256": "19f6a14bb647eee4608fde6ff20f21eee0d180e85cee46375cda2369e520ef9c"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0464.exr",
+   "bytes": 470461,
+   "sha256": "4a7bc7c9f31c2cc1685c586993df94c89af34de9442e21a4a46a3fb3e98954de"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0465.exr",
+   "bytes": 469105,
+   "sha256": "20701c65e18e788d456298739f52ff820a0ba8e5a847f55736a436216018de35"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0466.exr",
+   "bytes": 464211,
+   "sha256": "653b8a98f6fe01cfd3dcd7331760a196b877c0d8c316936e91969ecd9f21f403"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0467.exr",
+   "bytes": 461890,
+   "sha256": "2f060012b5c19136d3c9fc2d38f3cb2329722eefdb78e2db6483d97691668e96"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0468.exr",
+   "bytes": 456414,
+   "sha256": "bb50d4de6cd8bf5a7d21871ceaa3eedd5aa7a279d0c36ab22ed007f59d41cd39"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0469.exr",
+   "bytes": 448961,
+   "sha256": "55939cb40816b38f87bf239d6e47e87f96b878c441ee97bb03c6d3f114784ee6"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0470.exr",
+   "bytes": 441996,
+   "sha256": "d1d6f5d15ef069947e62f0564667b3d631380dcb19b3d8500743c9a825a97aeb"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0471.exr",
+   "bytes": 435822,
+   "sha256": "5364e8f9892bbb8bbd7ca6e365365c1c748ecacd49be1649f42971d4bfb5d3e3"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0472.exr",
+   "bytes": 425725,
+   "sha256": "01c54047da5e43cc69cdc10f0122230d9729b6b79f31e498436841f8668a45f2"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0473.exr",
+   "bytes": 415569,
+   "sha256": "efbe63762c9add50c40cfe1d1fbce36d14ea7ba4e25f992c45f2340c1bc85ee4"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0474.exr",
+   "bytes": 403202,
+   "sha256": "4ef4b3ecb18f282a1fec3b85491cdd66307039ee45e6f88a748d1128fc7605f9"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0475.exr",
+   "bytes": 391254,
+   "sha256": "cbc24b56eec20d63d3e91032a4d5de07ce3b01d44a1279f0afc5899a680d1608"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0476.exr",
+   "bytes": 389571,
+   "sha256": "4bc43801c011f8dae7e178f23ba3d6e729683580165ac9bd40c031b20f94de1e"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0477.exr",
+   "bytes": 394395,
+   "sha256": "9782bfe833b35921d8ef1fc7ad07adcc4f46b0fd9c87d11b28316c3bee3379cf"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0478.exr",
+   "bytes": 408759,
+   "sha256": "60c93658e6c7ae2f803145556523ab0f3308e8ea5074fd34314b7fc509231c41"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0479.exr",
+   "bytes": 424813,
+   "sha256": "1b7a1a3a82042006d61d1d210d52599f8ed6afff86b943b71a9bc367790fd697"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0480.exr",
+   "bytes": 439700,
+   "sha256": "89986eaf145d02d452e3cca1dd90f9772ed6787791a799a5c9dc4cca4b0b3e8d"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0481.exr",
+   "bytes": 456421,
+   "sha256": "7721b6234235434ac26146dec8195f77c5ab27deb1462f6d0e02b65831b5f4e6"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0482.exr",
+   "bytes": 471294,
+   "sha256": "c6352d0e2c15cba5c00c5e4b98538edfa566b4c828e9e4e2e727f9f058c8c8b2"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0483.exr",
+   "bytes": 484416,
+   "sha256": "90ebce9cd7d8c246292119223d272afc7c59184bcf640638fd88a89a546ecfa3"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0484.exr",
+   "bytes": 497306,
+   "sha256": "8ac835b5ad9cfe6d94b6f5dba8ac1070ca4188ee144052cbb1254980e1eee0e1"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0485.exr",
+   "bytes": 509648,
+   "sha256": "2a8c8901276656108d0183034a7304a525da4974ffe7ca992b7f8f657aa3ba50"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0486.exr",
+   "bytes": 520164,
+   "sha256": "d64a025bdf8db75cde5e412298fa638fe022f955e998046cc9b323382c144b19"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0487.exr",
+   "bytes": 528218,
+   "sha256": "ff5c5cb196e972202f9dc62cea117985e4c1dc7be06dcc28d0c685e50ac8c31d"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0488.exr",
+   "bytes": 537189,
+   "sha256": "dbfdea5e435e655a88fd1cc8798421cc0c7d4b3949eb6699e0db8581703c83a5"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0489.exr",
+   "bytes": 546684,
+   "sha256": "491d16c724eb847ac7f9297c095176ae96f6e0fa941af6cbf83d18db03f8bd7f"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0490.exr",
+   "bytes": 556476,
+   "sha256": "e4e03ccad9657aae09b841905721b0e20679c7ac4d980de20b1a138e5c4d796b"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0491.exr",
+   "bytes": 562023,
+   "sha256": "4ab1151a9c6fe5fa2471c721d1e5311e8933d17ebb480410c32681c13f0a3b14"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0492.exr",
+   "bytes": 564321,
+   "sha256": "79c8f0546641796f9fc3ee7cc704796cd75d869d322a33f5f71af3b06d240ae4"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0493.exr",
+   "bytes": 566340,
+   "sha256": "8073d0f19adf6487c08453bd1ee026c0c042f70e7bd14d71b17de717080fdf98"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0494.exr",
+   "bytes": 565273,
+   "sha256": "7cf90f4de9e7dfa5a43469971614465ec4433e53e6771607b7411d6b88d3d290"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0495.exr",
+   "bytes": 563724,
+   "sha256": "d6400552bc520652cb1433d76090dffe8de903c1de1fc91b7d619d4560abb0d2"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0496.exr",
+   "bytes": 559707,
+   "sha256": "910fcf5a03536a16110bf91c261a7aa038b2efcf751548e303c856f5a6f7e060"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0497.exr",
+   "bytes": 556394,
+   "sha256": "f06ac12fbbba33b9e4b498117e5356b2902a6e6e198aea5457045dfb121fb408"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0498.exr",
+   "bytes": 553215,
+   "sha256": "656ae2e034b6b9d68aeefcd4b85f20b45fab36f0e622028f82207318a244188d"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0499.exr",
+   "bytes": 542379,
+   "sha256": "b98a04ebdbe9aa6888ec14062f59c20650f09e234e8fe5c7ddd9d75318d76c03"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0500.exr",
+   "bytes": 535953,
+   "sha256": "fd9edaa0a8d695c9b12f07d14c848b6594d3b8543e635caefccd2d18808e8a2d"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0501.exr",
+   "bytes": 528205,
+   "sha256": "80b0b1d762947d34676dcb2eeb632b2e96f4e152c7e7a7d55c57e81c6f2783d7"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0502.exr",
+   "bytes": 515581,
+   "sha256": "706e5ef2102c3d9969bb49d9422da42d0b0eca2fc826444b88434238525889aa"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0503.exr",
+   "bytes": 499835,
+   "sha256": "7b6c18a405ddcb38f6eb419e692d604748e6b6e3fa4249fc0143952827325756"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0504.exr",
+   "bytes": 482797,
+   "sha256": "d9e0380a81a4a209e6467b0c9bb7b69e822d2535ea9583d25dcfef17601d3a76"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0505.exr",
+   "bytes": 472259,
+   "sha256": "86c2312b314748e1dbd542bbeea7c643f01cfbb51fbd298abb05eafc243039f3"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0506.exr",
+   "bytes": 467156,
+   "sha256": "7016b32ad06d949673f129709e3d7286802f9f0e370b71521e236615c66fb2ce"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0507.exr",
+   "bytes": 464371,
+   "sha256": "26b5605fedd6d8a3b5f24eabce5063f91d6f824f345bd16a4a3605cf4811e6ca"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0508.exr",
+   "bytes": 467907,
+   "sha256": "a7acf52d42ebd73b3ad79519cb9fe0fc419d681208b54b68515e557b73de6993"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0509.exr",
+   "bytes": 475703,
+   "sha256": "f2e5adcc03ad0e3e3c9c87e370a07bb8738b3f0838ba38c0c08305da5e3368e7"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0510.exr",
+   "bytes": 482909,
+   "sha256": "279e0c98c0cc99e32a40c8b095b61cd4b5b795e5375cf10c574d6ae0b824206d"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0511.exr",
+   "bytes": 483819,
+   "sha256": "319a39c0fb9044bd871f76777236b4abc5b2dae46bed7ae5bfc9f6cba92f6af0"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0512.exr",
+   "bytes": 489621,
+   "sha256": "57634a0a37f04658abcfe63287138cd1df4c7882e534a2eb26b0b0659e6f372e"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0513.exr",
+   "bytes": 492320,
+   "sha256": "5ab6d9a4ee210ca302a7b96c2fa983eca485aa8c753b7a1b910dff718da91e02"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0514.exr",
+   "bytes": 493435,
+   "sha256": "d1e1ada4a84c449f12b1df532a059ff9cbc44bd376ab489f3f145c9a5376524d"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0515.exr",
+   "bytes": 495556,
+   "sha256": "8152bf61569f107971358782f185f034326ce0832789e702e7eb96e3c162fdce"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0516.exr",
+   "bytes": 495970,
+   "sha256": "28af0c215f026e0b7c625ce489e8c68edf83490c5eedc2164575fe560679bd25"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0517.exr",
+   "bytes": 491988,
+   "sha256": "a0944ede13df497004ac14fc5643dce88a3e6b780ec0ad3da6f9782d201a205b"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0518.exr",
+   "bytes": 490834,
+   "sha256": "e69385b5db65abe0d74d6bd36757984e5e78d9e9cf81aa69a3e52ed4a5b4f7be"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0519.exr",
+   "bytes": 492514,
+   "sha256": "2ea4fd16ab1f6fef7e853fd13f73df6021c0f79a3f5378b632df22022751a625"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0520.exr",
+   "bytes": 491959,
+   "sha256": "03984cd9e4fc6efb5605445655df184535c37269e79e47ef27a36895546af565"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0521.exr",
+   "bytes": 491154,
+   "sha256": "7976749fa70a8827b2d34146ced31cf0e4ec7b5363a1c761854b19619d08c3b0"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0522.exr",
+   "bytes": 487504,
+   "sha256": "d099d07df8c0008433e5925b0765ac9c8c7a84d2a66ee3e02d8bf3c2b0d676be"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0523.exr",
+   "bytes": 483063,
+   "sha256": "13332d4e1bba97981f74c4b86dd7471ee9307125541125b4b9722fe8b70064b3"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0524.exr",
+   "bytes": 480341,
+   "sha256": "b8eab1cde6db9495470d21159c570c5304c2678fbb1532c6b86b084b0d8e42a2"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0525.exr",
+   "bytes": 477332,
+   "sha256": "acecb4255ec0ce88f5c710c351f7a2b1906a2ceb240ff5b06609bdc7ddb9e3d2"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0526.exr",
+   "bytes": 467005,
+   "sha256": "a8b7c2d35cea47a6a2fba83952b809d0366878abdafd83b3b5221a28c0b02c7b"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0527.exr",
+   "bytes": 452766,
+   "sha256": "46c95adfab8c66613e102125989f8730e3229a78a5859432f9daa3a65d7be020"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0528.exr",
+   "bytes": 430520,
+   "sha256": "75d7c47615c5d749f5247078e703e09693d03150bb1bfbae2390b1c182b3f18f"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0529.exr",
+   "bytes": 409904,
+   "sha256": "1ccfc139121b16b5d8efc5204f70653a5b721faf0c3ddb890e5b3bada40bf65a"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0530.exr",
+   "bytes": 388906,
+   "sha256": "89f8f4a5ed280287c08f99f1159bf9b7175e4e3d5c49992d9f38d761bd195ae8"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0531.exr",
+   "bytes": 362236,
+   "sha256": "d308c9b9bfb1b024ca620ae9cb088ee60f2171d1dec1362cdee2d1f29fd29eaa"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0532.exr",
+   "bytes": 337689,
+   "sha256": "0462b23a81328293853a8991f28b728bcfc2bf282ce47ab16aa2400e9fea62d8"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0533.exr",
+   "bytes": 319814,
+   "sha256": "c1d8ee3174ca5e2b047963102fe3972b46c1b8a6f0c7911ddbb5920d72fe4fed"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0534.exr",
+   "bytes": 314622,
+   "sha256": "07def2540f52c9de08093049a62e492267e800c0a7450cf4fdbc39b8f9bdbe18"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0535.exr",
+   "bytes": 312597,
+   "sha256": "afa9034cda0aa201561860705a82b85fd663e79edacc4bc57dbb9e951f6a0727"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0536.exr",
+   "bytes": 315046,
+   "sha256": "ce2c290ffbff8025265f420926491c93174045f36aa662999d5195d959944586"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0537.exr",
+   "bytes": 320613,
+   "sha256": "3f446c609f5cc02ec1b9088b589aa199e5e7403715765eb63aed361083e9e228"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0538.exr",
+   "bytes": 320900,
+   "sha256": "b8b4390b410307fb7fba65a5c1b0bc05e12f4edd832b3652708de80ca29f11d2"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0539.exr",
+   "bytes": 320366,
+   "sha256": "c6b9a2490f2dd4613d585551d714c8ba2bdf31ace854d91b9f3f098fa9df1a2b"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0540.exr",
+   "bytes": 319645,
+   "sha256": "1391ecf5a6d5792cf947b2fdf5f8ee378aa03d1dbc1dd224d1bb7c003919b74d"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0541.exr",
+   "bytes": 318756,
+   "sha256": "c53fb48227e67d974417988953d417d2a50a3d67f6472b239293b31b100b4c0a"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0542.exr",
+   "bytes": 311999,
+   "sha256": "5c41648771a21edc9bbd58296f71cdd8e3181419abcdbbb252757e6a8782c107"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0543.exr",
+   "bytes": 310162,
+   "sha256": "811659916a32e65565f6c9112081613d9876b73088de6ddaf68ef9730a18aa4e"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0544.exr",
+   "bytes": 308103,
+   "sha256": "f7443071b7e6c134e235329a5f1ff24a0bf94e560e776169c98a266d023d009a"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0545.exr",
+   "bytes": 305443,
+   "sha256": "1d278212854c4d6c9d4173bec197ec2384a16fcbf9405f34c87d53161a359929"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0546.exr",
+   "bytes": 306752,
+   "sha256": "8ddf77646b2e3b857453d962acfd69b0f2309de3deff3c75ce8f2561ca985ad6"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0547.exr",
+   "bytes": 309560,
+   "sha256": "2bb30e65ff684f7818e01ac02ff08deb168011cefa96217786f862a5f65ffd6e"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0548.exr",
+   "bytes": 313227,
+   "sha256": "3ba7ba1e9f4c46c95f9ab3624088721c89eeaa0955a5ac72d2ab314b5ae7d675"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0549.exr",
+   "bytes": 315293,
+   "sha256": "7c5a32f6adaea8ee9ef79945651ea0aa0c5da16880979f5659e9946b7cff3abb"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0550.exr",
+   "bytes": 317740,
+   "sha256": "04c0e90ebdf86a3254a4c555f06ab579ebcaeef2bbba49427872bebfd3f07a50"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0551.exr",
+   "bytes": 321067,
+   "sha256": "a11d7e9a85baa5cefb2d71eff39ab53e0b09bb68418fbf323659ccce28d5423a"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0552.exr",
+   "bytes": 325760,
+   "sha256": "998c499e05eb821b6acbf86c08ac89ec71e49b3fcd772db3edb8d71cea340c74"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0553.exr",
+   "bytes": 327908,
+   "sha256": "51ad3b1be2b574c5806c1ebed8abc9f26d5671c51226edccb92edf2cdd755030"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0554.exr",
+   "bytes": 330714,
+   "sha256": "f9a285b7826c9d7486cebc4e3a789c353792a47625d2513d50110f8616b1bc7d"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0555.exr",
+   "bytes": 333905,
+   "sha256": "50033f1f25cc1831b52343ef7447f04cb850dcea77fe4506c58b7f33f023d899"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0556.exr",
+   "bytes": 337175,
+   "sha256": "f8e525204f41253b9247069fc80519cc698ebbaa4f66dffefd0dd7be33c70372"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0557.exr",
+   "bytes": 339549,
+   "sha256": "516778c9423161f34396d7ebdde927d802d30a2f5a13e2bf15640512bc1a7975"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0558.exr",
+   "bytes": 342117,
+   "sha256": "d597abd9cbc08e466a3155e64d16e371a56effe37c824730c881b0577513bd66"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0559.exr",
+   "bytes": 345256,
+   "sha256": "37b2bfa1299aabd0b7e7f18fc6495f0d6e6b9ee00813be58703228a3fdfd424f"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0560.exr",
+   "bytes": 346947,
+   "sha256": "b4d5b20429dad509f93793aa866058ad144878ecaea39923acb15080e7ccf846"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0561.exr",
+   "bytes": 348646,
+   "sha256": "4860b8909946fa3cd74a02ef40767d7000e26deea10cd5e5b9ef3fe086948388"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0562.exr",
+   "bytes": 350728,
+   "sha256": "7ca3772369c9037966f3c56355578a43dad673d165d083ac56c0704aaff3a942"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0563.exr",
+   "bytes": 352597,
+   "sha256": "58844c0f5b56a4bbd13eb62be8602326c907031036a6e2e49926bd72088ec6b0"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0564.exr",
+   "bytes": 354097,
+   "sha256": "270b8245e7655bcf0be2986308b30222b45e7e0e5df6626aecb7409f3a5ee204"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0565.exr",
+   "bytes": 355658,
+   "sha256": "204dc5256ecc4cafed784ca804079d10754d53181d7b9c1412ba37a27d6a0dd7"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0566.exr",
+   "bytes": 357322,
+   "sha256": "d92d222face34f787852d84d59c73af9ed877feccfefda8c89f77cfb1e3a85f6"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0567.exr",
+   "bytes": 357704,
+   "sha256": "4985dabf471141bec6e271cf2d330b81d7dd6b22e571bf7adde48a44371712b7"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0568.exr",
+   "bytes": 358969,
+   "sha256": "f92540f26f70ff6a356c41fe8d64a22beaf72b176cd807b656219d76ac6978aa"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0569.exr",
+   "bytes": 360224,
+   "sha256": "a40950114a695c7e6f84a04044214462abac74c3c26116aae366778601ae8304"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0570.exr",
+   "bytes": 359886,
+   "sha256": "f5c50227102f85930650f0fbe6b38fbc87500525c542c57365632dab1dc883fa"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0571.exr",
+   "bytes": 360248,
+   "sha256": "f23e1f1428d990e715b0d1e1e882aa3f6c8f3b3a077938e9669de6e56d0a642d"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0572.exr",
+   "bytes": 361801,
+   "sha256": "6f6af697adfda45561d716b28e81fa0389e5fb1f38b8efdf3c5be9da26771afc"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0573.exr",
+   "bytes": 361782,
+   "sha256": "39877c0e751661a4f1d807e282c4835260d5acce0e2d1c2e837b52e08dbca225"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0574.exr",
+   "bytes": 362134,
+   "sha256": "9e5db8c8f52678903712379dbec04f0be476760449d6c7ef6f52e8d0abc0f191"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0575.exr",
+   "bytes": 362514,
+   "sha256": "5c7f24ecf02fc3cb65ea1b0660f1670707e4981d8a51a4c4293e0e7b1454114c"
+  },
+  {
+   "path": "04_render/SH040_Reassemble/frame_0576.exr",
+   "bytes": 362416,
+   "sha256": "7ac13c738f4142c5ab335ddb0a7cc9a7f48b5fde86f1c6e3ddda8a8dcb1a1ce4"
+  },
+  {
+   "path": "05_edit/README.txt",
+   "bytes": 222,
+   "sha256": "d284c36d95ddf6053325e03053507c70c3adaf13302cd57526f3a5ece72234b6"
+  },
+  {
+   "path": "05_edit/compose.py",
+   "bytes": 654,
+   "sha256": "115d79e857ea930ddf92e0f0b4e9b0d85df1cad2d661b5f70eddadf1c0e5690e"
+  },
+  {
+   "path": "06_audio/README.txt",
+   "bytes": 55,
+   "sha256": "b5966f8d5fac0b08cd30868878936f8d9e26073d5681f1f3b5b4fc49282d38bb"
+  },
+  {
+   "path": "07_output/PB10K_final.mp4",
+   "bytes": 10047368,
+   "sha256": "34662a3f3488c1ba3a4ae0fcaeace24d50dd31b9d0a35c439ba6dade75288f3f"
+  },
+  {
+   "path": "08_preview/SH010_Hero_contact.png",
+   "bytes": 1925064,
+   "sha256": "9cb9465531f1f09603daebc711fbc055066ed487ef694eb587953cb8ab30fbab"
+  },
+  {
+   "path": "08_preview/SH010_Hero_low.mp4",
+   "bytes": 101394,
+   "sha256": "66a9df8a1cd2b260682119ce9d33ef9a13cfcf29e48c24e7b1d8c62549e86982"
+  },
+  {
+   "path": "08_preview/SH020_Explode_contact.png",
+   "bytes": 1800467,
+   "sha256": "c4510b6bc09baebb9454e9c2e9b005e228c9cd183fad53d297b3235ffee37672"
+  },
+  {
+   "path": "08_preview/SH020_Explode_low.mp4",
+   "bytes": 218372,
+   "sha256": "f12aba1f25ecd3dd6aa9b21f754b4385d5ca64ee8986f25d79c3163731069928"
+  },
+  {
+   "path": "08_preview/SH030_Detail_contact.png",
+   "bytes": 4541822,
+   "sha256": "5d047d50648eb8304b60315889152bea5b17ef48ab769a98d3cf19816aeda5b9"
+  },
+  {
+   "path": "08_preview/SH030_Detail_low.mp4",
+   "bytes": 317688,
+   "sha256": "095cd2581f0c3013a9ee3b703b4f9032013e4ee5a708d1b37705852b359994e3"
+  },
+  {
+   "path": "08_preview/SH040_Reassemble_contact.png",
+   "bytes": 1608823,
+   "sha256": "edcedbb29ffa7ee1640400e30ab2eff258add188706016abb49b8210b571a4c3"
+  },
+  {
+   "path": "08_preview/SH040_Reassemble_low.mp4",
+   "bytes": 245713,
+   "sha256": "0697663a34586b80e4a596ed8b350156708a6a302c0745432ccfa0469a2e7f1f"
+  },
+  {
+   "path": "08_preview/render_check_0060.png",
+   "bytes": 720283,
+   "sha256": "91907d2f9f4a3750d53baf7e3206339db3b8fa140d357e380be65827930e31f8"
+  },
+  {
+   "path": "08_preview/render_check_0216.png",
+   "bytes": 811340,
+   "sha256": "710b0b6b9cba0771590fe3969dcfb2d172210ec9ed07e328719ce655612eb7b2"
+  },
+  {
+   "path": "08_preview/render_check_0372.png",
+   "bytes": 1615713,
+   "sha256": "26ac557196eb8a92880cfd6076c16a0c2b85397237e0a02148df90b37ddeee2f"
+  },
+  {
+   "path": "08_preview/render_check_0504.png",
+   "bytes": 667092,
+   "sha256": "9d81519abdfeac303425c7e3751d8817072ffdf6946e41d57fc1e060d9686d71"
+  },
+  {
+   "path": "REVIEW_看片说明.md",
+   "bytes": 630,
+   "sha256": "7c8afec1c9383481d0d7ac27e54bc8749d1061659c77a1bdab5c720067ea20de"
+  },
+  {
+   "path": "RIGHTS_权利说明.md",
+   "bytes": 889,
+   "sha256": "a2d54deafc752d81a2d269fe6b2c78b9feaa8a54ee3ffaf22449f6e4dacf9dfd"
+  },
+  {
+   "path": "shotlist.csv",
+   "bytes": 459,
+   "sha256": "d130fc2bec6d7eeeb25a12858171fac61d5c1900bf08e09d39df1ad611312e9c"
+  }
+ ]
+}
